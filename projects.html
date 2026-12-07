@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="us">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>sezium's blog</title>
+    <link rel="icon" type="image/x-icon" href="images/icon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+
+    <link rel="stylesheet" href="css/colors.css">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script>hljs.highlightAll();</script>
+
+  <body>
+
+    <div class="card-column">
+      <div class="card-row" style="display: flex; gap: 8px; justify-content: flex-end;">
+        <a href="index.html"><button class="button">Home</button></a>
+        <a href="blog.html"><button class="button">Blog</button></a>
+        <a href="projects.html"><button class="button">Projects</button></a>
+      </div>
+      <div class="card-row">
+        <div class="card">
+          <h2 class="card-title">CHIP-8 Emulator</h2>
+          <div class="card-content">
+            <div class="card-row">
+              <div>
+                <p>A CHIP-8 emulator written in C99 using SDL2 for graphics and input handling and SDL2_mixer for audio playback.
+
+                The emulator implements the CHIP-8 instruction set and features:
+
+                </p>
+                <ul>
+                  <li><b>64×32</b> monochrome display.</li>
+                  <li>CHIP-8 <b>hexadecimal keypad</b> mapping.</li>
+                  <li>Sound timer with <b>beep audio</b> playback.</li>
+                  <li><b>ROM loading</b> through command-line arguments.</li>
+                  <li><b>500Hz</b> clock speed</li>
+                </ul>
+                <p>
+                You can find everything about CHIP8 <a href="https://en.wikipedia.org/wiki/CHIP-8">here</a>.</p>
+              </div>
+            </div>
+          </div>
+          <div class="card-footer">
+            Take a look at my <a href="https://github.com/sezium">github</a>.
+          </div>
+        </div>
+        <div class="card" style="display: flex; flex-direction: column; height: 100%;">
+          <h2 class="card-title">A small preview</h2>
+          <div class="card-content" style="flex: 1; display: flex; flex-direction: column; justify-content: center;">
+            <video
+                src="https://private-user-images.githubusercontent.com/170514547/671460114-e030279a-a15b-4794-87c1-5a15ef11fd6a.mp4?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTY2NjE0ODIsIm5iZiI6MTc5NjY2MTE4MiwicGF0aCI6Ii8xNzA1MTQ1NDcvNjcxNDYwMTE0LWUwMzAyNzlhLWExNWItNDc5NC04N2MxLTVhMTVlZjExZmQ2YS5tcDQ_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjA3JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIwN1QxNjMzMDJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wY2JmMWZkOThiMjE5OWM4NjIwMWNlODQ2YjY3MGUyNmI3YjM1NTA0ODM5YzJlNWNhODEyOTVlNjUxOWY3ZjM3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9dmlkZW8lMkZtcDQifQ.tBJyE7r-qbCWnOblBJrGKCyC3-xqA0QRbzeon1W1ygg"
+                controls
+                muted
+                class="d-block rounded-bottom-2 border-top width-fit"
+                style="max-height: 260px;">
+            </video>
+          </div>
+
+          <div class="card-footer">
+            <a href="https://github.com/sezium/chip8">github</a> repository.
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+

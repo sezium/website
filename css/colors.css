@@ -1,0 +1,28 @@
+:root
+{
+    --bg0: #242324;
+    --fb0: #313031;
+    --fb1: #414041;
+    --gray: #8E8E8E;
+    --txttitle: #ffe6c0;
+    --txtctx: #ffffff;
+    --shadow: #231C19;
+    --shadow-white: #646261;
+    --shadow-black: #0C0B0A;
+    
+    --link: #7dcaed;
+
+    --pressed: #DB932A;
+    --hold: #E5B261;
+
+  --hljs-bg: transparent;        /* bg0_hard */
+  --hljs-text: #ebdbb2;      /* fg */
+  --hljs-comment: #928374;   /* gray */
+  --hljs-keyword: #FF3930;   /* red */
+  --hljs-string: #B8BB26;    /* green */
+  --hljs-number: #d3869b;    /* purple */
+  --hljs-function: #F1B131;  /* yellow */
+  --hljs-type: #83a598;      /* blue */
+  --hljs-meta: #d3869b;      /* aqua */
+}
+
