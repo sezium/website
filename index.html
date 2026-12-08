@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>sezium's blog</title>
+    <title>sezium's website</title>
     <link rel="icon" type="image/x-icon" href="images/icon.png">
     <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
@@ -31,7 +31,7 @@
         <div class="card" style="flex: 5;">
           <h2 class="card-title">About Me</h2>
           <div class="card-content">
-            <p>Hi, I'm Matteo aka <b>sezium</b>, an Italian programmer who likes computer, low-level programming, competitive programming, algorithms and chess.
+            <p>Hi, I'm Matteo aka <b>sezium</b>, an Italian programmer who likes computer, low-level (competitive) programming, algorithms, art, music and chess.
             I'm currently studying computer science at <a href="https://www.uniba.it/it/">Università degli Studi di Bari Aldo Moro</a>.
             I started programming since I was 12, my first programming language was C++.
             My favourite programming language is C(99).
@@ -59,28 +59,22 @@
       </div>
 
       <div class="card-row">
-        <div class="card" style="flex: 2;">
+        <div class="card">
           <h2 class="card-title">Exercise 2-9 | The C programming Language Second Edition</h2>
           <div class="card-content">
             <p>Can You Guess what this code does?</p>
             <div class="card-footer">
               <pre><code>#include &lt;stdio.h&gt;
 
-unsigned
-foo(unsigned x)
-{
+unsigned foo(unsigned x) {
   unsigned l;
-
   for(l = 0; x; x &= x - 1, l++);
 
   return l;
 }
 
-int
-main(void)
-{
+int main(void) {
   printf("%u\n", foo(42));
-
   return 0;
 }</pre></code>
             </div>
@@ -90,34 +84,32 @@ main(void)
           </div>
         </div>
       <div class="card-column">
-        <div class="card" style="flex: 3;">
-          <h2 class="card-title">Achivements</h2>
+        <div class="card">
+          <h2 class="card-title">Achivements & Goals</h2>
           <div class="card-content">
           <ul>
-            <li><a href="https://training.olinfo.it/user/sezy">OII</a> (Olimpiadi Italiane di Informatica):<br>
+            <li><a href="https://training.olinfo.it/user/sezy">OII</a> (Olimpiadi Italiane di Informatica)<br>
               I've managed to qualify to the last stage of the Italian Olimpiads of Informatics during high school
-              and I've got a honorable mention placing (59/13845). </li>
+              and I've got a honorable mention placing 59 participants out of 13845.</li>
+            <br>
+            <li><b>BeraOS</b><br>
+              My main goal is to write a hand crafted os for the risc-v ISA. I think
+              that It unifies everything about programming, creativity and knowledge.
+              </li>
           </ul>
           </div>
         </div>
-        <div class="card" style="flex: 3;">
+        <div class="card">
           <h2 class="card-title">Contact</h2>
           <div class="card-content">
-          <div class="card-footer">
-            About this <a href="https://en.wikipedia.org/wiki/Nighthawks_(Hopper)">painting</a>.
-          </div>
-          <div class="card-footer">
-            About this <a href="https://en.wikipedia.org/wiki/Nighthawks_(Hopper)">painting</a>.
-          </div>
-          <div class="card-footer">
-            About this <a href="https://en.wikipedia.org/wiki/Nighthawks_(Hopper)">painting</a>.
-          </div>
+                <ul>
+                  <li>email: <a href="mailto:ssezium@proton.me">ssezium@proton.me</a></li>
+                  <li>github: <a href="https://github.com/sezium">sezium</a></li>
+                </ul>
           </div>
         </div>
       </div>
       </div>
     </div>
-
-
   </body>
 </html>
