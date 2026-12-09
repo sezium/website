@@ -45,6 +45,7 @@ a:active {
 a:hover {
   color: var(--link);
   text-decoration: underline;
+  filter: drop-shadow(0 5px 10px color-mix(in srgb, var(--hold) 33%, transparent));
 }
 
 a:has(.button),
@@ -217,6 +218,26 @@ p {
     clip-path: inset(1px -8px -8px -8px);
 }
 
+/* .enter-button-wrapper { */
+/*   filter: drop-shadow(0 15px 30px rgba(0, 0, 255, 0.5)); */
+/* } */
+/**/
+/* .enter-button { */
+/*   clip-path: polygon(90% 0%, 100% 50%, 90% 100%, 0% 100%, 0% 0%); */
+/**/
+/*   background-color: green; */
+/*   color: white; */
+/*   height: 20px; */
+/*   position: fixed; */
+/*   text-align: center; */
+/*   top: 0; */
+/*   padding: 0 8px 0 8px; */
+/*   z-index: 100; */
+/* } */
+/**/
+/* .enter-triangle { */
+/**/
+/* } */
 
 .hljs {
   background: var(--hljs-bg);
