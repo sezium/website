@@ -14,7 +14,8 @@ class NavBar extends HTMLElement {
 <div class="card">
   <div class="card-footer" style="display:flex; margin:0;">
     <nav class="card-row" style="gap:8px;">
-      <button type="button" class="arrow-button" data-href="${new URL('../home.html', base)}" onclick="location.href=this.dataset.href">
+      <!-- <button type="button" class="arrow-button" data-href="${new URL('../home.html', base)}" onclick="location.href=this.dataset.href"> -->
+      <button type="button" class="arrow-button" data-href="${new URL('../home.html', base)}">
         <span>Sezium</span>
       </button>
 
