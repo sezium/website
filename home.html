@@ -6,14 +6,15 @@
     <title>sezium's website</title>
     <link rel="icon" type="image/x-icon" href="images/icon.png">
     <link href="css/fonts.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
 
     <link rel="stylesheet" href="css/colors.css">
     <link rel="stylesheet" href="css/style.css">
   </head>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
-  <script>hljs.highlightAll();</script>
+  <script defer src="js/highlight/highlight.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => window.hljs?.highlightAll());
+  </script>
   <script src="js/navbar.js"></script>
 
   <body>
@@ -24,11 +25,7 @@
       <div class="card-row">
         <div class="card" style="flex: 1;">
           <h2 class="card-title">About Me 
-            <button class="arrow-button" style="margin: 0 0 0 20px;">
-              <i class="glow"></i>
-              <span>Etichetta</span>
           </h2>
-            </button>
             <div class="card-content">
               <p>Hi, I'm Matteo aka <b>sezium</b>, an Italian programmer who likes computer, low-level (competitive) programming, algorithms, art, music and chess.
               I'm currently studying computer science at <a href="https://www.uniba.it/it/">Università degli Studi di Bari Aldo Moro</a>.
@@ -63,7 +60,7 @@
           <div class="card-content">
             <p>Can You Guess what this code does?</p>
             <div class="card-footer">
-              <pre><code>#include &lt;stdio.h&gt;
+              <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 unsigned foo(unsigned x) {
   unsigned l;

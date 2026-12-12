@@ -289,7 +289,6 @@ p {
 .arrow-button {
   position: relative;
   width: 276px;
-  height: 38px;
   padding: 0 20px 0 12px;
 
   display: inline-flex;
@@ -371,7 +370,7 @@ p {
       <feGaussianBlur stdDeviation='1.5'/> \
     </filter> \
     <path d='M0 0H267.72L276 19L267.72 38H0Z' \
-      fill='none' stroke='black' stroke-width='6' \
+      fill='none' stroke='black' stroke-width='3' \
       filter='url(%23b)'/> \
   </svg>") center / 100% 100% no-repeat,
   var(--hold);
