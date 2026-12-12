@@ -9,15 +9,23 @@ const links = [
 
 class NavBar extends HTMLElement {
   connectedCallback() {
+    this.style.display = 'block';
     this.innerHTML = `
-<nav class="card-row" style="display:flex; gap:8px; justify-content:flex-end;">
-      <button type="button" class="arrow-button" style="margin-right:auto;">
-      <span>Sezium</span>
+<div class="card">
+  <div class="card-footer" style="display:flex; margin:0;">
+    <nav class="card-row" style="gap:8px;">
+      <button type="button" class="arrow-button" data-href="${new URL('../home.html', base)}" onclick="location.href=this.dataset.href">
+        <span>Sezium</span>
       </button>
+
+      <div style="flex:1;"></div>
+
       ${links.map(([nome, url]) =>
         `<button type="button" class="button" style="flex:none;" data-href="${new URL(url, base)}" onclick="location.href=this.dataset.href">${nome}</button>`
       ).join('')}
-      </nav>`;
+    </nav>
+  </div>
+</div>`;
   }
 }
 
