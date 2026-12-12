@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>sezium's website</title>
+    <link href="css/fonts.css" rel="stylesheet">
     <link rel="icon" type="image/x-icon" href="images/icon.png">
-    <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
 
     <link rel="stylesheet" href="css/colors.css">
@@ -14,22 +14,12 @@
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
   <script>hljs.highlightAll();</script>
+  <script src="js/navbar.js"></script>
 
   <body>
 
     <div class="card-column">
-      <div class="card-row" style="display: flex; gap: 8px; justify-content: flex-end;">
-        <a href="index.html"><button class="button">Home</button></a>
-        <a href="blog.html"><button class="button">Blog</button></a>
-        <a href="projects.html"><button class="button">Projects</button></a>
-      </div>
-
-        <div class="card">
-          <h2 class="card-title">My projects' philosophy</h2>
-          <div class="card-footer" style="text-align: left; flex: 1; display: flex; flex-direction: column; justify-content: center;">
-            <p>Check out <a href="https://example.com">"How I build projects"</a>, what do I use to build and why I use them.</p>
-          </div>
-        </div>
+      <nav-bar></nav-bar>
 
       <div class="card-row">
         <div class="card">
@@ -55,28 +45,23 @@
               </div>
             </div>
           </div>
-        </div>
-        <div class="card" style="display: flex; flex-direction: column; height: 100%;">
-          <h2 class="card-title">A small preview</h2>
-          <div class="card-content" style="flex: 1; display: flex; flex-direction: column; justify-content: center;">
-          <div class="card-footer">
-            <video
-                src="https://private-user-images.githubusercontent.com/170514547/671460114-e030279a-a15b-4794-87c1-5a15ef11fd6a.mp4?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTY3OTcyMDEsIm5iZiI6MTc5Njc5NjkwMSwicGF0aCI6Ii8xNzA1MTQ1NDcvNjcxNDYwMTE0LWUwMzAyNzlhLWExNWItNDc5NC04N2MxLTVhMTVlZjExZmQ2YS5tcDQ_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjA5JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIwOVQwNjE1MDFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04NjRjYzgxODAxYzkyNGQ0ZDU5MTZiMjI5OTdmYjNkNDFlZmEzZDcxZjdhOTE0ZTA4MTRmNzJkOTA3YzUyMDA5JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9dmlkZW8lMkZtcDQifQ.JIvfrNiIgvqgMs8ebUhIvOSZKOeD4oIfmGForozz0po"
-                controls
-                muted
-                class="d-block rounded-bottom-2 border-top width-fit"
-                style="max-height: 260px;">
-            </video>
-          </div>
-          </div>
-
           <div class="card-footer">
             Take a look at this github <a href="https://github.com/sezium/chip8">repository.</a> 
           </div>
         </div>
+        <div class="card" style="flex: 2;">
+          <h2 class="card-title">A small preview</h2>
+          <div class="card-content" style="display: flex; flex-direction: column; justify-content: center;">
+            <div class="card-footer">
+              <video src="images/preview.mp4" controls muted
+                     style="width:100%; height:auto;">
+              </video>
+            </div>
+          </div>
+        </div>
       </div>
 
-      <div class="card-row" style="display: flex; gap: 8px; justify-content: flex-end;">
+      <div class="card-row"> 
         <div class="card" style="flex: 5";>
           <div class="card-content" style="flex: 1; display: flex; flex-direction: column; justify-content: center;">
           <div class="card-footer">
@@ -91,13 +76,12 @@
             <!-- <a href="https://github.com/sezium/chip8">github</a> repository. -->
           </div>
         </div>
-        <div class="card" style="flex: 3;">
+        <div class="card" style="flex: 2.5;">
           <h2 class="card-title">NixOS dotfiles configuration</h2>
           <div class="card-content">
             <p>A personal <a href="https://nixos.org">nixos</a> configuration with <a href="https://github.com/nix-community/home-manager">home-manager</a>.
             This custom configuration is still evolving.
             My goal is to create a simple yet reproducable configuration.
-            This repository is almost 3 years old!
 
             <b>MAIN FEATURES</b>
             </p>

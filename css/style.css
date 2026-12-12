@@ -63,29 +63,24 @@ body
 {
     font-family: "Titillium Web";
     background-color: var(--bg0);
-    display: flex;
     justify-content: center;
-    max-width: 1024px;
-    min-width: 512px;
+    width: 1024px;
     padding: 32px 0 0 0;
     margin: 0 auto;
 }
 
-.card-row
-{
-  flex: 1;
-  display: flex;
-  align-items: stretch;
-  gap: 12px;
-  margin: 0;
-
-}
-
+.card-row,
 .card-column {
   display: flex;
-  flex-direction: column;
-  gap: 16px;
+  flex: 1;
+  gap: 12px;
 }
+
+.card-column { flex-direction: column; }
+
+.card-row > * { min-width: 0; }
+
+.card-row > .card-column { flex-basis: 24px; } /* padding di .card: 12 + 12 */
 
 .card
 {
@@ -286,4 +281,110 @@ p {
 
 .hljs-meta .hljs-string {
   color: var(--hljs-string);
+}
+
+
+
+
+.arrow-button {
+  position: relative;
+  width: 276px;
+  height: 38px;
+  padding: 0 20px 0 12px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+
+  border: 0;
+  box-shadow: none;
+  color: #080e08;
+  font: inherit;
+  cursor: pointer;
+
+  background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' \
+    width='276' height='38'> \
+    \
+    <clipPath id='c'> \
+      <path d='M0 0H267.72L276 19L267.72 38H0Z'/> \
+    </clipPath> \
+    \
+    <filter id='b' filterUnits='userSpaceOnUse' \
+      x='-10' y='-10' width='296' height='58'> \
+      <feGaussianBlur stdDeviation='1.5'/> \
+    </filter> \
+    \
+    <g clip-path='url(%23c)'> \
+      <!-- fondo verde --> \
+      <path d='M0 0H267.72L276 19L267.72 38H0Z' \
+        fill='%235eb764'/> \
+      \
+      <!-- sfumatura nera: sinistra, basso, punta --> \
+      <path d='M265.54 -5L276 19L267.72 38H0V-5' \
+        fill='none' stroke='black' stroke-width='3' \
+        filter='url(%23b)'/> \
+      \
+      <!-- sfumatura bianca in alto --> \
+      <path d='M-5 0H272' \
+        fill='none' stroke='white' stroke-width='1' \
+        stroke-opacity='1' filter='url(%23b)'/> \
+    </g> \
+  </svg>") center / 100% 100% no-repeat;
+}
+
+/* disattiva eventuali vecchi livelli rimasti altrove */
+.arrow-button::before,
+.arrow-button::after {
+  content: none;
+}
+
+.arrow-button span {
+  font-weight: 600;
+  white-space: nowrap;
+}
+.arrow-button {
+  transition: filter .016s ease;
+}
+
+.arrow-button:hover,
+.arrow-button:focus-visible {
+  filter:
+    brightness(1.3)
+    drop-shadow(0 0px 1px rgba(94, 183, 100, .2))
+    drop-shadow(0 0px 1px rgba(94, 183, 100, .2))
+    drop-shadow(0 0px 1px rgba(94, 183, 100, .2))
+    drop-shadow(0 0px 1px rgba(94, 183, 100, .2));
+}
+.arrow-button:active {
+  /* come .button: il testo scende di 2px */
+  padding: 4px 20px 0 12px;
+  filter: none;
+  clip-path: polygon(0 0, 97% 0, 100% 50%, 97% 100%, 0 100%);
+  filter:
+    brightness(1.3);
+
+  /* ombra incassata su tutti i lati, fondo var(--hold) */
+  background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' \
+    width='276' height='38'> \
+    <filter id='b' filterUnits='userSpaceOnUse' \
+      x='-10' y='-10' width='296' height='58'> \
+      <feGaussianBlur stdDeviation='1.5'/> \
+    </filter> \
+    <path d='M0 0H267.72L276 19L267.72 38H0Z' \
+      fill='none' stroke='black' stroke-width='6' \
+      filter='url(%23b)'/> \
+  </svg>") center / 100% 100% no-repeat,
+  var(--hold);
+}
+
+
+a:has(.button) {
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+.arrow-button {
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-user-drag: none;
 }
