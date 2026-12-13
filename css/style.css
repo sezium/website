@@ -290,3 +290,40 @@ nav-bar .button { flex: none; }
   nav-bar .arrow-button { grid-column: 1 / -1; }
   nav-bar .nav-links .button:nth-child(3) { grid-column: auto; }
 }
+
+.divider {
+    position: relative;
+    width: auto;
+    height: 1.5px;
+    margin: 16px 0px;
+
+    background: linear-gradient(
+        to bottom,
+        #1e1e1e 0%,
+        #141414 50%,
+        #1d1d1d 100%
+    );
+
+    box-shadow:
+        0 -1.5px 3px rgba(0, 0, 0, 0.18),
+        0 0.75px 2px rgba(0, 0, 0, 0.7);
+}
+
+.divider::after {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 0;
+    right: 0;
+    height: 1px;
+
+    background: linear-gradient(
+        to bottom,
+        transparent 0%,
+        rgba(255, 255, 255, 0.8) 65%,
+        transparent 100%
+    );
+
+    filter: blur(1px);
+    pointer-events: none;
+}
