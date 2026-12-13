@@ -1,9 +1,17 @@
-:root { --column-left: max(304px, 50vw - 512px); }
-.tree-rail { position: absolute; top: 0; bottom: 0; left: calc((var(--column-left) + 240px) / -2); width: 240px; }
-#tree { position: sticky; top: 32px; max-height: calc(100vh - 64px); }
+.tree-rail { width: 100%; }
 #tree .card-content { flex: 0 1 auto; min-height: 0; overflow: auto; }
 
-body.has-tree { position: relative; margin-left: var(--column-left); }
+@media (min-width: 1024px) {
+  :root { --column-left: max(304px, 50vw - 512px); }
+  body.has-tree {
+    position: relative;
+    width: min(1024px, 100% - var(--column-left) - var(--edge));
+    margin-left: var(--column-left);
+  }
+  .tree-rail { position: absolute; top: 0; bottom: 0; left: calc((var(--column-left) + 240px) / -2); width: 240px; }
+  #tree { position: sticky; top: 32px; max-height: calc(100vh - 64px); }
+}
+
 #tree summary { cursor: pointer; color: var(--txttitle); line-height: 1.8; }
 #tree details details, #tree a { margin-left: 12px; }
 #tree a { display: block; font-size: 14px; }
@@ -12,3 +20,6 @@ body.has-tree { position: relative; margin-left: var(--column-left); }
 #entry .card-content > * + * { margin-top: 10px; }
 #entry ol, #entry ul { padding-left: 20px; }
 math-plot svg { display: block; width: 100%; background: var(--bg0); }
+#entry code { overflow-wrap: anywhere; }
+#entry pre code { overflow-wrap: normal; }
+#entry .katex-display { overflow: auto hidden; }

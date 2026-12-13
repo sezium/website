@@ -1,6 +1,26 @@
-<play-card title="Clearing the lowest set bit">
-  <p><code>x &amp; (x - 1)</code> removes the lowest 1 bit, so the loop runs once per set bit.</p>
-  <pre><code class="language-c">for (n = 0; x; x &amp;= x - 1)
-  n++;</code></pre>
+<play-card title="What does the code do?">
+  <p>It <b>counts the bits set to 1</b> in <code>x</code>. For 42, which is <code>101010</code> in binary, it prints 3.</p>
+  <pre><code class="language-c">unsigned foo(unsigned x) {
+  unsigned l;
+  for (l = 0; x; x &amp;= x - 1, l++)
+    ;
+  return l;
+}</code></pre>
   <footer>K&amp;R, exercise 2-9</footer>
+</play-card>
+
+<play-card title="Why x &amp; (x - 1) works">
+  <p>Subtracting 1 turns the lowest 1 into 0 and every 0 below it into 1. The bits above stay the same.</p>
+  <p>The AND keeps only what <code>x</code> and <code>x - 1</code> share, so exactly the lowest 1 disappears.</p>
+  <pre><code class="nohighlight">x         = 101000
+x - 1     = 100111
+x &amp; (x-1) = 100000</code></pre>
+</play-card>
+
+<play-card title="Step by step with 42">
+  <pre><code class="nohighlight">start   101010   l = 0
+step 1  101000   l = 1
+step 2  100000   l = 2
+step 3  000000   l = 3  stop</code></pre>
+  <p>The loop runs once for each 1, not once for each bit of the number.</p>
 </play-card>

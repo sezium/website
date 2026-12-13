@@ -2,5 +2,5 @@
   "introduction": { "playground": "About the playground" },
   "guide": { "writing": "How to write here" },
   "math": { "functions": "Functions" },
-  "cs": { "popcount": "Counting bits" }
+  "cs": { "popcount": "Exercise 2-9: counting bits" }
 }

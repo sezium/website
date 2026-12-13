@@ -1,4 +1,5 @@
 :root {
+  --edge: 32px;
   --shadow-sides:
     inset 8px 0 3px -7.5px var(--shadow-black),
     inset -8px 0 3px -7.5px var(--shadow-black),
@@ -23,9 +24,9 @@ html {
 
 body {
   font-family: "Titillium Web";
-  min-width: 1024px;
-  width: min(1024px, 100% - max(0px, 50vw - 512px));
-  margin: 32px 0 32px max(0px, 50vw - 512px);
+  width: min(1024px, 100% - 2 * var(--edge));
+  margin: 32px 0 32px max(var(--edge), 50vw - 512px);
+  overflow-wrap: break-word;
   padding: 0;
 }
 
@@ -166,7 +167,7 @@ nav-bar { display: block; width: 100%; }
   -webkit-user-drag: none;
   transition: filter 0.016s ease;
   background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' \
-    width='276' height='38'> \
+    width='276' height='38' viewBox='0 0 276 38' preserveAspectRatio='none'> \
     \
     <clipPath id='c'> \
       <path d='M0 0H267.72L276 19L267.72 38H0Z'/> \
@@ -199,7 +200,7 @@ nav-bar { display: block; width: 100%; }
   filter: brightness(1.3);
   clip-path: polygon(0 0, 97% 0, 100% 50%, 97% 100%, 0 100%);
   background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' \
-    width='276' height='38'> \
+    width='276' height='38' viewBox='0 0 276 38' preserveAspectRatio='none'> \
     <filter id='b' filterUnits='userSpaceOnUse' \
       x='-10' y='-10' width='296' height='58'> \
       <feGaussianBlur stdDeviation='1.5'/> \
@@ -250,7 +251,7 @@ nav-bar { display: block; width: 100%; }
 }
 
 nav-bar .card-footer { display: flex; margin: 0; }
-nav-bar .card-row { gap: 8px; }
+nav-bar .card-row { flex-wrap: wrap; gap: 8px; }
 nav-bar .button { flex: none; }
 .spacer { flex: 1; }
 
@@ -258,9 +259,23 @@ nav-bar .button { flex: none; }
 .flex-2-5 { flex: 2.5; }
 .flex-5 { flex: 5; }
 .flex-full { flex: 100%; }
-.card--narrow { width: 384px; margin: 0 auto; text-align: center; }
+.card--narrow { width: min(384px, 100%); margin: 0 auto; text-align: center; }
 .center-row { display: flex; align-items: center; height: 100%; }
 .center-column { display: flex; flex-direction: column; justify-content: center; }
 .media { display: block; width: 100%; height: auto; }
 .media-inline { width: 100%; height: auto; }
 .card-footer.contact { display: flex; align-items: center; width: 100%; margin: auto; text-align: left; }
+
+@media (max-width: 768px) {
+  .card-row:not(nav) { flex-direction: column; }
+  .card-row:not(nav) > * { flex: none; }
+  .spacer { display: none; }
+  nav-bar .arrow-button { width: 100%; height: 38px; }
+  nav-bar .button { flex: 1; min-width: 0; }
+}
+
+@media (max-width: 512px) {
+  :root { --edge: 16px; }
+  body { margin-top: var(--edge); margin-bottom: var(--edge); }
+  nav-bar .button { flex: 1 0 40%; }
+}
