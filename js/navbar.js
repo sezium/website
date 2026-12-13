@@ -1,5 +1,5 @@
 const PAGES = {
-  Home: 'home.html',
+  Home: './',
   Playground: 'playground.html',
   Blog: 'blog.html',
   Projects: 'projects.html',
