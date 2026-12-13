@@ -390,7 +390,7 @@ html {
   background: repeating-conic-gradient(
     var(--bg0) 0% 25%,
     var(--fb0) 0% 50%
-  ) max(0px, 50vw - 512px) 0 / 64px 64px;
+  ) max(0px, 51.68vw - 512px) 0 / 96px 96px;
 }
 
 
