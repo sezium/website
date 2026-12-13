@@ -277,11 +277,13 @@ nav-bar .button { flex: none; }
   body { margin-top: var(--edge); margin-bottom: var(--edge); }
 }
 
-@media (max-width: 600px) {
-  nav-bar .card { padding: 6px; }
-  nav-bar .card-footer { padding: 4px; }
-  nav-bar .card-row, .nav-links { gap: 4px; }
-  nav-bar .button { min-width: 0; padding: 6px 4px; font-size: 12px; }
-  nav-bar .button:active { padding: 8px 4px 4px; }
-  nav-bar .arrow-button { padding: 0 10px 0 6px; font-size: 12px; }
+@media (max-width: 640px) {
+  nav-bar .card-row { display: grid; grid-template-columns: 1fr auto auto; }
+  nav-bar .arrow-button { grid-row: span 2; width: auto; height: auto; padding: 0 10px 0 6px; }
+  .nav-links { display: contents; }
+}
+
+@media (max-width: 352px) {
+  nav-bar .card-row { grid-template-columns: auto auto; justify-content: center; }
+  nav-bar .arrow-button { grid-column: 1 / -1; grid-row: auto; height: 35px; }
 }
