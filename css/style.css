@@ -279,11 +279,13 @@ nav-bar .button { flex: none; }
 
 @media (max-width: 640px) {
   nav-bar .card-row { display: grid; grid-template-columns: 1fr auto auto; }
-  nav-bar .arrow-button { grid-row: span 2; width: auto; height: auto; padding: 0 10px 0 6px; }
+  nav-bar .arrow-button { width: auto; padding: 0 10px 0 6px; }
   .nav-links { display: contents; }
+  .nav-links .button:nth-child(3) { grid-column: 2; }
 }
 
 @media (max-width: 352px) {
   nav-bar .card-row { grid-template-columns: auto auto; justify-content: center; }
-  nav-bar .arrow-button { grid-column: 1 / -1; grid-row: auto; height: 35px; }
+  nav-bar .arrow-button { grid-column: 1 / -1; }
+  nav-bar .nav-links .button:nth-child(3) { grid-column: auto; }
 }
