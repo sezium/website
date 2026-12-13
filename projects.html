@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="us">
+<html lang="en">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,9 +9,9 @@
     <link href="css/fonts.css" rel="stylesheet">
     <link rel="stylesheet" href="css/colors.css">
     <link rel="stylesheet" href="css/style.css">
-  </head>
 
-  <script src="js/navbar.js"></script>
+    <script src="js/navbar.js"></script>
+  </head>
 
   <body>
 
@@ -46,12 +46,11 @@
             Take a look at this github <a href="https://github.com/sezium/chip8">repository.</a> 
           </div>
         </div>
-        <div class="card" style="flex: 2;">
+        <div class="card flex-2">
           <h2 class="card-title">A small preview</h2>
-          <div class="card-content" style="display: flex; flex-direction: column; justify-content: center;">
+          <div class="card-content center-column">
             <div class="card-footer">
-              <video src="images/preview.mp4" controls muted
-                     style="width:100%; height:auto;">
+              <video src="images/preview.mp4" controls muted class="media-inline">
               </video>
             </div>
           </div>
@@ -59,21 +58,20 @@
       </div>
 
       <div class="card-row"> 
-        <div class="card" style="flex: 5";>
-          <div class="card-content" style="flex: 1; display: flex; flex-direction: column; justify-content: center;">
+        <div class="card flex-5">
+          <div class="card-content center-column">
           <div class="card-footer">
             <div>
-              <img src="images/system.png" alt="" style="width: 100%; height: auto; display: block;">
+              <img src="images/system.png" alt="Current system screenshot" class="media">
             </div>
           </div>
           </div>
 
           <div class="card-footer">
             <p>A Screenshot of the current system. -- Wallpaper's author is <a href="https://github.com/San7o">San7o</a>.</p>
-            <!-- <a href="https://github.com/sezium/chip8">github</a> repository. -->
           </div>
         </div>
-        <div class="card" style="flex: 2.5;">
+        <div class="card flex-2-5">
           <h2 class="card-title">NixOS dotfiles configuration</h2>
           <div class="card-content">
             <p>A personal <a href="https://nixos.org">nixos</a> configuration with <a href="https://github.com/nix-community/home-manager">home-manager</a>.
@@ -94,7 +92,7 @@
               <li>Neovim</li>
               <li>Stylix Support</li>
             </ul><p>
-          </div>
+          </p></div>
         </div>
       </div>
 

@@ -16,14 +16,14 @@
     --hold: #E5B261;
     --green: #5AA263;
 
-    --hljs-bg: transparent;        /* bg0_hard */
-    --hljs-text: #ebdbb2;      /* fg */
-    --hljs-comment: #928374;   /* gray */
-    --hljs-keyword: #FF3930;   /* red */
-    --hljs-string: #B8BB26;    /* green */
-    --hljs-number: #d3869b;    /* purple */
-    --hljs-function: #F1B131;  /* yellow */
-    --hljs-type: #83a598;      /* blue */
-    --hljs-meta: #d3869b;      /* aqua */
+    --hljs-bg: transparent;
+    --hljs-text: #ebdbb2;
+    --hljs-comment: #928374;
+    --hljs-keyword: #FF3930;
+    --hljs-string: #B8BB26;
+    --hljs-number: #d3869b;
+    --hljs-function: #F1B131;
+    --hljs-type: #83a598;
+    --hljs-meta: #d3869b;
 }
 

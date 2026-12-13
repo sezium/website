@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="us">
+<html lang="en">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,13 +8,13 @@
     <link href="css/fonts.css" rel="stylesheet">
     <link rel="stylesheet" href="css/colors.css">
     <link rel="stylesheet" href="css/style.css">
-  </head>
 
-  <script src="js/navbar.js"></script>
-  <script defer src="js/highlight/highlight.min.js"></script>
-  <script>
-    document.addEventListener('DOMContentLoaded', () => window.hljs?.highlightAll());
-  </script>
+    <script src="js/navbar.js"></script>
+    <script defer src="js/highlight/highlight.min.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => window.hljs?.highlightAll());
+    </script>
+  </head>
 
   <body>
 
@@ -22,7 +22,7 @@
       <nav-bar></nav-bar>
 
       <div class="card-row">
-        <div class="card" style="flex: 1;">
+        <div class="card">
           <h2 class="card-title">About Me 
           </h2>
             <div class="card-content">
@@ -40,12 +40,12 @@
               This website is compromise of software and art which i like.</p>
             </div>
         </div>
-        <div class="card" style="flex: 1;">
+        <div class="card">
           <h2 class="card-title">Nighthawks (1942) by Edward Hopper</h2>
           <div class="card-content">
-            <div class="card-image" style="display: flex; align-items: center; height: 100%;">
+            <div class="center-row">
               <div class="card-footer">
-                <img src="images/hopper.jpg" alt="" style="width: 100%; height: auto; display: block;">
+                <img src="images/hopper.jpg" alt="Nighthawks" class="media">
               </div>
             </div>
           </div>
@@ -56,7 +56,7 @@
       </div>
 
       <div class="card-row">
-        <div class="card" style="flex: 1;">
+        <div class="card">
           <h2 class="card-title">Exercise 2-9 | The C programming Language Second Edition</h2>
           <div class="card-content">
             <p>Can You Guess what this code does?</p>
@@ -73,7 +73,7 @@ unsigned foo(unsigned x) {
 int main(void) {
   printf("%u\n", foo(42));
   return 0;
-}</pre></code>
+}</code></pre>
             </div>
             <div class="card-footer">
               <p>output: 3</p>
@@ -81,13 +81,10 @@ int main(void) {
           </div>
         </div>
         <div class="card-column">
-          <div class="card" style="flex: 100%;">
+          <div class="card flex-full">
             <h2 class="card-title">Current Projects</h2>
             <div class="card-content">
               <ul>
-                <!-- <li><a href="https://training.olinfo.it/user/sezy">OII</a> (Olimpiadi Italiane di Informatica)<br> -->
-                <!--   I've managed to qualify to the last stage of the Italian Olimpiads of Informatics during high school -->
-                <!--   and I've got a honorable mention placing 59 participants out of 13845.</li> -->
                 <li><b>Text Editor</b><br>
                   A Terminal text editor written in C(99). It is a vi-like editor with a subset of vi keybindings.
                 </li>
@@ -96,7 +93,7 @@ int main(void) {
           <div class="card">
             <h2 class="card-title">Contact</h2>
             <div class="card-content">
-              <div class="card-footer" style="display:flex; align-items:center; width:100%; margin:auto; text-align: left;">
+              <div class="card-footer contact">
                 <ul>
                   <li>email: <a href="mailto:ssezium@proton.me">ssezium@proton.me</a></li>
                   <li>github: <a href="https://github.com/sezium">sezium</a></li>

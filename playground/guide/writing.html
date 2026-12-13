@@ -1,0 +1,24 @@
+<play-card title="When to use a card">
+  <p>One card holds <b>one idea</b>. Two ideas, two cards. Every card needs a title; it also becomes its name in the tree.</p>
+  <pre><code class="nohighlight">&lt;play-card title="My idea"&gt;
+  &lt;p&gt;Explanation, with math like $a^2$.&lt;/p&gt;
+  &lt;footer&gt;Source or result&lt;/footer&gt;
+&lt;/play-card&gt;</code></pre>
+</play-card>
+
+<play-card title="When to use a footer">
+  <p>Use it for what <b>supports</b> the idea: a source, a link, a program's output. At most one. If the card makes no sense without it, it belongs in the body.</p>
+  <footer>This line is a footer.</footer>
+</play-card>
+
+<play-card title="Code, math and plots">
+  <p>Code: <code>&lt;pre&gt;&lt;code class="language-c"&gt;</code>. Math: <code>$inline$</code> or <code>$$block$$</code> (write <code>\lt</code> for "less than"). A graph helps when shape matters:</p>
+  <pre><code class="nohighlight">&lt;math-plot fn="x*x" from="-3" to="3"&gt;&lt;/math-plot&gt;</code></pre>
+</play-card>
+
+<play-card title="Adding an entry">
+  <ol>
+    <li>Create <code>playground/&lt;category&gt;/&lt;file&gt;.html</code>.</li>
+    <li>Add <code>"file": "Title"</code> under that category in <code>playground/index.json</code>. A new key there is a new category.</li>
+  </ol>
+</play-card>

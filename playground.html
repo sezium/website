@@ -1,33 +1,29 @@
 <!DOCTYPE html>
-<html lang="us">
+<html lang="en">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>sezium's website</title>
+    <title>sezium's playground</title>
     <link rel="icon" type="image/x-icon" href="images/icon.png">
-
-    <link href="css/fonts.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/fonts.css">
     <link rel="stylesheet" href="css/colors.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="js/katex/katex.min.css">
+    <link rel="stylesheet" href="css/playground.css">
+    <script src="js/navbar.js"></script>
+    <script defer src="js/highlight/highlight.min.js"></script>
+    <script defer src="js/katex/katex.min.js"></script>
+    <script defer src="js/katex/auto-render.min.js"></script>
+    <script type="module" src="js/playground/app.js"></script>
   </head>
-
-  <script src="js/navbar.js"></script>
-
-  <body>
-
-    <div class="card-column" style="width: 100%;">
+  <body class="has-tree">
+    <aside id="tree" class="card">
+      <h2 class="card-title">Tree View</h2>
+      <nav class="card-content" aria-label="Entries"></nav>
+    </aside>
+    <div class="card-column">
       <nav-bar></nav-bar>
-
-      <center>
-        <div class="card" style="display: flex; width: 384px;">
-          <h2 class="card-title">Coming Soon...</h2>
-          <div class="card-content">
-            <img src="images/girl.png" alt="" style="width: 100%; height: auto; display: block;">
-          </div>
-          <div class="card-footer">
-            About this <a href="https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring">tronie</a>.
-          </div>
-        </div>
+      <main id="entry" class="card-column"></main>
+    </div>
   </body>
 </html>
-

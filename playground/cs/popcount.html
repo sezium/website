@@ -1,0 +1,6 @@
+<play-card title="Clearing the lowest set bit">
+  <p><code>x &amp; (x - 1)</code> removes the lowest 1 bit, so the loop runs once per set bit.</p>
+  <pre><code class="language-c">for (n = 0; x; x &amp;= x - 1)
+  n++;</code></pre>
+  <footer>K&amp;R, exercise 2-9</footer>
+</play-card>

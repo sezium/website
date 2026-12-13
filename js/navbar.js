@@ -1,33 +1,25 @@
-const base = document.currentScript.src;
+const PAGES = {
+  Home: 'home.html',
+  Playground: 'playground.html',
+  Blog: 'blog.html',
+  Projects: 'projects.html',
+};
+const root = new URL('..', document.currentScript.src);
 
-const links = [
-  ['Home', '../home.html'],
-  ['Playground', '../playground.html'],
-  ['Blog', '../blog.html'],
-  ['Projects', '../projects.html'],
-];
+const button = ([name, page]) =>
+  `<button type="button" class="button" data-href="${new URL(page, root)}">${name}</button>`;
 
-class NavBar extends HTMLElement {
+customElements.define('nav-bar', class extends HTMLElement {
   connectedCallback() {
-    this.style.display = 'block';
     this.innerHTML = `
-<div class="card">
-  <div class="card-footer" style="display:flex; margin:0;">
-    <nav class="card-row" style="gap:8px;">
-      <!-- <button type="button" class="arrow-button" data-href="${new URL('../home.html', base)}" onclick="location.href=this.dataset.href"> -->
-      <button type="button" class="arrow-button" data-href="${new URL('../home.html', base)}">
-        <span>Sezium</span>
-      </button>
-
-      <div style="flex:1;"></div>
-
-      ${links.map(([nome, url]) =>
-        `<button type="button" class="button" style="flex:none;" data-href="${new URL(url, base)}" onclick="location.href=this.dataset.href">${nome}</button>`
-      ).join('')}
-    </nav>
-  </div>
-</div>`;
+      <div class="card"><div class="card-footer"><nav class="card-row">
+        <button type="button" class="arrow-button"><span>Sezium</span></button>
+        <div class="spacer"></div>
+        ${Object.entries(PAGES).map(button).join('')}
+      </nav></div></div>`;
+    this.onclick = ({ target }) => {
+      const href = target.closest('[data-href]')?.dataset.href;
+      if (href) location.href = href;
+    };
   }
-}
-
-customElements.define('nav-bar', NavBar);
+});

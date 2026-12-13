@@ -1,0 +1,6 @@
+{
+  "introduction": { "playground": "About the playground" },
+  "guide": { "writing": "How to write here" },
+  "math": { "functions": "Functions" },
+  "cs": { "popcount": "Counting bits" }
+}
