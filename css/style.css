@@ -251,9 +251,9 @@ nav-bar { display: block; width: 100%; }
 }
 
 nav-bar .card-footer { display: flex; margin: 0; }
-nav-bar .card-row { flex-wrap: wrap; min-width: 0; gap: 8px; }
-nav-bar .arrow-button { height: 35px; max-width: 100%; }
-.nav-links { display: flex; gap: 8px; margin-left: auto; }
+nav-bar .card-row { min-width: 0; gap: 8px; }
+nav-bar .arrow-button { flex: 0 1 276px; min-width: min-content; height: 35px; }
+.nav-links { display: flex; flex: none; gap: 8px; margin-left: auto; }
 nav-bar .button { flex: none; }
 
 .flex-2 { flex: 2; }
@@ -270,14 +270,18 @@ nav-bar .button { flex: none; }
 @media (max-width: 768px) {
   .card-row:not(nav) { flex-direction: column; }
   .card-row:not(nav) > * { flex: none; }
-  nav-bar .arrow-button, .nav-links { margin: 0 auto; }
-}
-
-@media (max-width: 544px) {
-  .nav-links { display: grid; grid-template-columns: repeat(2, auto); }
 }
 
 @media (max-width: 512px) {
   :root { --edge: 16px; }
   body { margin-top: var(--edge); margin-bottom: var(--edge); }
+}
+
+@media (max-width: 600px) {
+  nav-bar .card { padding: 6px; }
+  nav-bar .card-footer { padding: 4px; }
+  nav-bar .card-row, .nav-links { gap: 4px; }
+  nav-bar .button { min-width: 0; padding: 6px 4px; font-size: 12px; }
+  nav-bar .button:active { padding: 8px 4px 4px; }
+  nav-bar .arrow-button { padding: 0 10px 0 6px; font-size: 12px; }
 }
