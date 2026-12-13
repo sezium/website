@@ -14,8 +14,7 @@ customElements.define('nav-bar', class extends HTMLElement {
     this.innerHTML = `
       <div class="card"><div class="card-footer"><nav class="card-row">
         <button type="button" class="arrow-button"><span>Sezium</span></button>
-        <div class="spacer"></div>
-        ${Object.entries(PAGES).map(button).join('')}
+        <div class="nav-links">${Object.entries(PAGES).map(button).join('')}</div>
       </nav></div></div>`;
     this.onclick = ({ target }) => {
       const href = target.closest('[data-href]')?.dataset.href;
