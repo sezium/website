@@ -156,7 +156,7 @@ nav-bar { display: block; width: 100%; }
   align-items: center;
   justify-content: flex-end;
   width: 276px;
-  padding: 0 20px 0 12px;
+  padding: 0 24px 0 12px;
   border: 0 solid transparent;
   box-shadow: none;
   font: inherit;
@@ -184,7 +184,7 @@ nav-bar { display: block; width: 100%; }
         fill='%235eb764'/> \
       \
       <path d='M265.54 -5L276 19L267.72 38H0V-5' \
-        fill='none' stroke='black' stroke-width='3' \
+        fill='none' stroke='black' stroke-width='2' \
         filter='url(%23b)'/> \
       \
       <path d='M-5 0H272' \
@@ -208,7 +208,7 @@ nav-bar { display: block; width: 100%; }
       <feGaussianBlur stdDeviation='1.5'/> \
     </filter> \
     <path d='M0 0H267.72L276 19L267.72 38H0Z' \
-      fill='none' stroke='black' stroke-width='3' \
+      fill='none' stroke='black' stroke-width='2' \
       filter='url(%23b)'/> \
   </svg>");
 }
@@ -280,7 +280,7 @@ nav-bar .button { flex: none; }
 
 @media (max-width: 640px) {
   nav-bar .card-row { display: grid; grid-template-columns: 1fr auto auto; }
-  nav-bar .arrow-button { width: auto; padding: 0 10px 0 6px; }
+  nav-bar .arrow-button { width: auto; padding: 0 24px 0 6px; }
   .nav-links { display: contents; }
   .nav-links .button:nth-child(3) { grid-column: 2; }
 }
