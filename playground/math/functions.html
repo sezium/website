@@ -1,8 +1,67 @@
-<play-card title="Parabola">
-  <p>The roots of $ax^2+bx+c$ are</p>
-  <p>$$x = \frac{-b \pm \sqrt{b^2-4ac}}{2a}$$</p>
-  <math-plot fn="x*x - 2" from="-3" to="3"></math-plot>
+<play-card title="Function">
+  <p><b>Definition.</b> For non-empty $A,B$, a <b>function</b> $f:A\to B$ assigns to each $a\in A$ exactly one $b\in B$, written $b=f(a)$.</p>
+  <p>$A$ is the <b>domain</b>, $B$ the <b>codomain</b>, $f(a)$ the image of $a$.</p>
+  <p>$g(a)=a-5$ is not a function from $\mathbb N$ to $\mathbb N$, but it is from $\mathbb N$ to $\mathbb Z$.</p>
 </play-card>
-<play-card title="Sine">
-  <math-plot fn="sin(x)" from="-7" to="7"></math-plot>
+
+<play-card title="Equal, constant, identity">
+  <p><b>Definition.</b> Functions are <b>equal</b> if they share domain, codomain and $f(a)=g(a)$ for every $a$. A <b>constant</b> function has $f(a)=x$ for a fixed $x\in B$. The <b>identity</b> is $\mathrm{Id}_A(a)=a$.</p>
+  <p>Example: $8n+4$ and $4(2n+1)$ on $\mathbb N$ are equal.</p>
 </play-card>
+
+<play-card title="Image">
+  <p><b>Definition.</b> For $X\subseteq A$, the <b>image</b> of $X$ is $f(X)=\{f(a)\mid a\in X\}$. $\mathrm{Im}(f)=f(A)$.</p>
+  <ul><li>$g(a)=5a$ on $\mathbb Z$: the image is the multiples of 5.</li><li>$f(n)=n+3$ on $\mathbb N$: the image is $\mathbb N\setminus\{0,1,2\}$.</li></ul>
+</play-card>
+
+<play-card title="Preimage">
+  <p><b>Definition.</b> For $Y\subseteq B$, the <b>preimage</b> of $Y$ is $f^{-1}(Y)=\{a\in A\mid f(a)\in Y\}$.</p>
+  <p>With $f(x)=x^2$ on $\mathbb R$: $f^{-1}(\{0\})=\{0\}$, $f^{-1}(\{1\})=\{-1,1\}$, $f^{-1}(\{-1,-3\})=\emptyset$.</p>
+</play-card>
+
+<play-card title="Images and preimages">
+  <p><b>Definition.</b> Here $f:A\to B$, with $X,X'\subseteq A$ and $Y,Y'\subseteq B$.</p>
+  <ul><li>$f(X\cap X')\subseteq f(X)\cap f(X')$</li><li>$f(X\cup X')=f(X)\cup f(X')$</li><li>$f^{-1}(Y\cap Y')=f^{-1}(Y)\cap f^{-1}(Y')$</li><li>$f^{-1}(Y\cup Y')=f^{-1}(Y)\cup f^{-1}(Y')$</li></ul>
+  <p>The first can be strict: with $a^2$, $X=\{0,2\}$, $X'=\{0,-2\}$ we get $\{0\}$ against $\{0,4\}$.</p>
+</play-card>
+
+<play-card title="Proofs for images">
+  <p><b>Definition.</b> To prove $S\subseteq T$, take any element of $S$ and show it is in $T$.</p>
+  <p><b>1.</b> If $b\in f(X\cap X')$ then $b=f(z)$ with $z\in X$ and $z\in X'$, so $b\in f(X)\cap f(X')$.</p>
+  <p><b>2.</b> $b\in f(X\cup X')\Leftrightarrow b=f(z)$ with $z\in X$ or $z\in X'\Leftrightarrow b\in f(X)\cup f(X')$.</p>
+  <p><b>3.</b> $a\in f^{-1}(Y\cap Y')\Leftrightarrow f(a)\in Y$ and $f(a)\in Y'$. <b>4.</b> Same, with “or”.</p>
+</play-card>
+
+<play-card title="Graph">
+  <p><b>Definition.</b> The <b>graph</b> of $f$ is $\Gamma(f)=\{(a,f(a))\mid a\in A\}\subseteq A\times B$.</p>
+  <p>The graph of $f(x)=x^2$:</p>
+  <math-plot fn="x*x" from="-3" to="3"></math-plot>
+</play-card>
+
+<play-card title="Injective">
+  <p><b>Definition.</b> $f$ is <b>injective</b> (one-to-one) if $f(a)=f(a')\Rightarrow a=a'$.</p>
+  <ul><li>$3x+5$ on $\mathbb Z$ is injective.</li><li>$y^2+4$ and $|x|$ are not: $a$ and $-a$ share an image.</li><li>$cx+d$ on $\mathbb R$ is injective when $c\ne0$.</li><li>Each preimage $f^{-1}(\{b\})$ has at most one element.</li></ul>
+</play-card>
+
+<play-card title="Surjective">
+  <p><b>Definition.</b> $f$ is <b>surjective</b> (onto) if $\forall b\in B\ \exists a\in A: f(a)=b$, that is $f(A)=B$.</p>
+  <ul><li>$5z+4$ is not surjective on $\mathbb Z$ ($b=0$ needs $a=-\frac45$), but it is on $\mathbb Q$.</li><li>$s^4+3$ on $\mathbb R$ is not: its values are $\ge3$.</li><li>$2a^3-\frac12$ on $\mathbb R$ is.</li></ul>
+</play-card>
+
+<play-card title="Bijective">
+  <p><b>Definition.</b> $f$ is <b>bijective</b> if it is injective and surjective: $\forall b\in B\ \exists!\,a\in A: f(a)=b$.</p>
+  <p>Surjectivity gives existence of $a$, injectivity its uniqueness.</p>
+</play-card>
+
+<play-card title="Composition">
+  <p><b>Definition.</b> For $f:A\to B$ and $g:B\to C$, the <b>composition</b> $g\circ f:A\to C$ is $(g\circ f)(a)=g(f(a))$.</p>
+  <p>It is associative, but in general $g\circ f\ne f\circ g$.</p>
+  <footer>Added: not in my lecture notes.</footer>
+</play-card>
+
+<play-card title="Inverse function">
+  <p><b>Definition.</b> For a bijective $f:A\to B$, the <b>inverse</b> $f^{-1}:B\to A$ sends $b$ to the only $a$ with $f(a)=b$.</p>
+  <p>$f^{-1}\circ f=\mathrm{Id}_A$ and $f\circ f^{-1}=\mathrm{Id}_B$.</p>
+  <footer>Added: not in my lecture notes.</footer>
+</play-card>
+

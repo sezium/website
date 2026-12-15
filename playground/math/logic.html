@@ -1,0 +1,38 @@
+<play-card title="Propositions">
+  <p><b>Definition.</b> A <b>proposition</b> is a statement that is either true (T, 1) or false (F, 0), never both.</p>
+  <p>“8 is odd” is a false proposition. “$x$ is positive” is not one until quantified: “$\forall x\in\mathbb Z$, $x$ is positive” is false.</p>
+</play-card>
+
+<play-card title="Quantifiers">
+  <p><b>Definition.</b> $\forall$ “for all” is the <b>universal</b> quantifier, $\exists$ “there exists” the <b>existential</b> one. $\exists!$ means “exactly one”.</p>
+  <p>$\neg(\forall x\,P(x))\Leftrightarrow\exists x\,\neg P(x)$ and $\neg(\exists x\,P(x))\Leftrightarrow\forall x\,\neg P(x)$: one counterexample refutes a “for all”.</p>
+  <p><b>Order matters</b>: in $\forall x\,\exists y\,\forall a$, $y$ may depend on $x$ but not on $a$.</p>
+</play-card>
+
+<play-card title="Negation, AND, OR">
+  <p><b>Definition.</b> <b>Negation</b> $\neg P$ is true if $P$ is false. <b>Conjunction</b> $P\wedge Q$ is true only if both are. <b>Disjunction</b> $P\vee Q$ is false only if both are.</p>
+  <table><tr><th>$P$</th><th>$Q$</th><th>$\neg P$</th><th>$P\wedge Q$</th><th>$P\vee Q$</th></tr><tr><td>T</td><td>T</td><td>F</td><td>T</td><td>T</td></tr><tr><td>T</td><td>F</td><td>F</td><td>F</td><td>T</td></tr><tr><td>F</td><td>T</td><td>T</td><td>F</td><td>T</td></tr><tr><td>F</td><td>F</td><td>T</td><td>F</td><td>F</td></tr></table>
+</play-card>
+
+<play-card title="Tautology and contradiction">
+  <p><b>Definition.</b> A <b>tautology</b> is always true ($P\vee\neg P$). A <b>contradiction</b> is always false ($P\wedge\neg P$).</p>
+</play-card>
+
+<play-card title="Implication">
+  <p><b>Definition.</b> The <b>implication</b> $P\to Q$ is false only when $P$ is true and $Q$ is false. The <b>biconditional</b> $P\leftrightarrow Q$ is true when both have the same value.</p>
+  <p>$P\to Q$ equals $\neg P\vee Q$. $P\leftrightarrow Q$ equals $(P\to Q)\wedge(Q\to P)$.</p>
+  <table><tr><th>$P$</th><th>$Q$</th><th>$P\to Q$</th><th>$Q\to P$</th><th>$P\leftrightarrow Q$</th></tr><tr><td>T</td><td>T</td><td>T</td><td>T</td><td>T</td></tr><tr><td>T</td><td>F</td><td>F</td><td>T</td><td>F</td></tr><tr><td>F</td><td>T</td><td>T</td><td>F</td><td>F</td></tr><tr><td>F</td><td>F</td><td>T</td><td>T</td><td>T</td></tr></table>
+</play-card>
+
+<play-card title="Logical equivalence">
+  <p><b>Definition.</b> $P\Leftrightarrow Q$: the two propositions have the <b>same truth table</b>.</p>
+  <ul><li>$\neg(P\wedge Q)\Leftrightarrow\neg P\vee\neg Q$</li><li>$\neg(P\vee Q)\Leftrightarrow\neg P\wedge\neg Q$</li><li>$(P\wedge Q)\vee R\Leftrightarrow(P\vee R)\wedge(Q\vee R)$</li><li>$(P\to Q)\Leftrightarrow(\neg Q\to\neg P)$ (contrapositive)</li></ul>
+  <p>Proof of the first: the last two columns match.</p>
+  <table><tr><th>$P$</th><th>$Q$</th><th>$\neg(P\wedge Q)$</th><th>$\neg P\vee\neg Q$</th></tr><tr><td>T</td><td>T</td><td>F</td><td>F</td></tr><tr><td>T</td><td>F</td><td>T</td><td>T</td></tr><tr><td>F</td><td>T</td><td>T</td><td>T</td></tr><tr><td>F</td><td>F</td><td>T</td><td>T</td></tr></table>
+</play-card>
+
+<play-card title="Theorem">
+  <p><b>Definition.</b> A <b>theorem</b> is a proven statement $P\Rightarrow Q$: it never happens that the <b>hypothesis</b> $P$ is true and the <b>thesis</b> $Q$ false.</p>
+  <p>A <b>proof</b> assumes $P$ and derives $Q$. Proving $\neg Q\Rightarrow\neg P$ instead is equivalent.</p>
+</play-card>
+

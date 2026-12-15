@@ -1,6 +1,6 @@
 {
   "introduction": { "playground": "About the playground" },
   "guide": { "writing": "How to write here" },
-  "math": { "functions": "Functions" },
+  "math": { "sets": "Sets", "logic": "Logic", "functions": "Functions" },
   "cs": { "popcount": "Exercise 2-9: counting bits" }
 }

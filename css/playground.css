@@ -23,3 +23,5 @@ math-plot svg { display: block; width: 100%; background: var(--bg0); }
 #entry code { overflow-wrap: anywhere; }
 #entry pre code { overflow-wrap: normal; }
 #entry .katex-display { overflow: auto hidden; }
+#entry table { border-collapse: collapse; margin-top: 10px; }
+#entry th, #entry td { border: 1px solid black; padding: 2px 10px; text-align: center; }

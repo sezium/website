@@ -1,0 +1,63 @@
+<play-card title="Sets and membership">
+  <p><b>Definition.</b> A <b>set</b> is a collection of objects, called its <b>elements</b>. There must be a criterion that says whether an object belongs to it.</p>
+  <p>Sets use capital letters, elements small ones. Exactly one of $a\in A$ and $a\notin A$ holds.</p>
+  <p>The <b>empty set</b> $\emptyset$ is the only set with no elements. Number sets: $\mathbb N$ natural, $\mathbb Z$ integer, $\mathbb Q$ rational, $\mathbb R$ real.</p>
+</play-card>
+
+<play-card title="Describing a set">
+  <p><b>Definition.</b> A set is given by <b>listing</b> its elements or by a <b>characteristic property</b>: $A=\{a\mid a \text{ satisfies } P\}$, where “|” or “:” reads “such that”.</p>
+  <p>In a list, order does not matter and each element appears once. Venn diagrams draw sets as regions.</p>
+  <p>$\mathbb Q=\{\frac pq\mid p,q\in\mathbb Z,\ q\ne0\}$</p>
+</play-card>
+
+<play-card title="Cardinality">
+  <p><b>Definition.</b> The <b>cardinality</b> $|A|$ of a finite set $A$ is the number of its elements.</p>
+  <p>$|\emptyset|=0$, $|A\times B|=|A|\cdot|B|$, $|\mathcal P(A)|=2^{|A|}$.</p>
+  <footer>Added: not in my lecture notes.</footer>
+</play-card>
+
+<play-card title="Inclusion and equality">
+  <p><b>Definition.</b> $A$ is a <b>subset</b> of $B$, $A\subseteq B$, if $\forall x\in A,\ x\in B$. Two sets are <b>equal</b> if $A\subseteq B$ and $B\subseteq A$.</p>
+  <p><b>Proper inclusion</b> $A\subsetneq B$: $A\subseteq B$ and $\exists b\in B: b\notin A$. Not included, $A\nsubseteq B$: $\exists a\in A: a\notin B$.</p>
+  <ul><li>$\emptyset\subseteq A$ and $A\subseteq A$ always hold; $A\subsetneq A$ never does.</li><li>If $A\subseteq B$ and $B\subseteq C$ then $A\subseteq C$.</li><li>$\mathbb N\subseteq\mathbb Z\subseteq\mathbb Q\subseteq\mathbb R$</li></ul>
+</play-card>
+
+<play-card title="Properties of + and ·">
+  <p><b>Definition.</b> A <b>neutral element</b> of an operation leaves every element unchanged. An operation is <b>commutative</b> if order does not matter, <b>associative</b> if grouping does not.</p>
+  <p>In $\mathbb N,\mathbb Z,\mathbb Q,\mathbb R$:</p>
+  <ul><li>$a+b=b+a$, $a\cdot b=b\cdot a$</li><li>$(a+b)+c=a+(b+c)$, $(a\cdot b)\cdot c=a\cdot(b\cdot c)$</li><li>$a+0=a$, $a\cdot1=a$</li></ul>
+</play-card>
+
+<play-card title="Intersection, union, difference">
+  <p><b>Definition.</b> $A\cap B=\{x\mid x\in A\wedge x\in B\}$, $A\cup B=\{x\mid x\in A\vee x\in B\}$, $A\setminus B=\{x\mid x\in A\wedge x\notin B\}$.</p>
+  <p>The “or” is inclusive. $A$ and $B$ are <b>disjoint</b> if $A\cap B=\emptyset$.</p>
+  <p>Example: the even integers $\{2x\mid x\in\mathbb Z\}$ and the odd ones $\{2y+1\mid y\in\mathbb Z\}$ are disjoint and their union is $\mathbb Z$.</p>
+</play-card>
+
+<play-card title="Laws of union and intersection">
+  <p><b>Definition.</b> A <b>set identity</b> is an equality that holds for all sets.</p>
+  <ul><li>$A\cup\emptyset=A$, $A\cap\emptyset=\emptyset$</li><li>$A\cup A=A=A\cap A$</li><li>$A\cap B\subseteq A\subseteq A\cup B$</li><li>If $A\subseteq B$: $A\cup B=B$ and $A\cap B=A$</li><li>Both are commutative and associative</li><li>$(A\cup B)\cap C=(A\cap C)\cup(B\cap C)$ and $(A\cap B)\cup C=(A\cup C)\cap(B\cup C)$</li></ul>
+</play-card>
+
+<play-card title="Complement">
+  <p><b>Definition.</b> If $B\subseteq A$, the <b>complement</b> of $B$ in $A$ is $C_A(B)=\{x\in A\mid x\notin B\}$.</p>
+  <p>Example: $A=\{1,2,3,4\}$, $B=\{2,4\}$, $C_A(B)=\{1,3\}$.</p>
+  <ul><li>$C_A(A)=\emptyset$, $C_A(\emptyset)=A$</li><li>$B\cup C_A(B)=A$, $B\cap C_A(B)=\emptyset$</li><li><b>De Morgan</b> ($B,C\subseteq A$): $C_A(B\cup C)=C_A(B)\cap C_A(C)$ and $C_A(B\cap C)=C_A(B)\cup C_A(C)$</li></ul>
+</play-card>
+
+<play-card title="Proof of De Morgan">
+  <p><b>Definition.</b> Two sets are proved equal by <b>double inclusion</b>.</p>
+  <p><b>(⊆)</b> If $x\in C_A(B\cup C)$ then $x\in A$ and $x\notin B\cup C$, so $x\notin B$ and $x\notin C$. Hence $x\in C_A(B)\cap C_A(C)$.</p>
+  <p><b>(⊇)</b> If $x\in C_A(B)\cap C_A(C)$ then $x\in A$, $x\notin B$ and $x\notin C$, so $x\notin B\cup C$. Hence $x\in C_A(B\cup C)$.</p>
+</play-card>
+
+<play-card title="Cartesian product">
+  <p><b>Definition.</b> $A\times B=\{(a,b)\mid a\in A,\ b\in B\}$, the set of all <b>ordered pairs</b>.</p>
+  <p>$\{1,2\}\times\{x,y\}=\{(1,x),(1,y),(2,x),(2,y)\}$. $\mathbb R\times\mathbb R$ is the Cartesian plane.</p>
+</play-card>
+
+<play-card title="Power set">
+  <p><b>Definition.</b> The <b>power set</b> of $A$ is $\mathcal P(A)=\{X\mid X\subseteq A\}$.</p>
+  <p>It always contains $\emptyset$ and $A$. $\mathcal P(\{a,b\})=\{\emptyset,\{a\},\{b\},\{a,b\}\}$, and $\mathcal P(\emptyset)=\{\emptyset\}\ne\emptyset$.</p>
+</play-card>
+
