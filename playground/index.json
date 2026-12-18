@@ -1,6 +1,16 @@
 {
-  "introduction": { "playground": "About the playground" },
-  "guide": { "writing": "How to write here" },
-  "math": { "sets": "Sets", "logic": "Logic", "functions": "Functions" },
-  "cs": { "popcount": "Exercise 2-9: counting bits" }
+  "1-introduction": [
+    "about-the-playground"
+  ],
+  "2-guide": [
+    "how-to-write-here"
+  ],
+  "3-math": [
+    "1-sets",
+    "2-logic",
+    "3-functions"
+  ],
+  "4-cs": [
+    "counting-bits"
+  ]
 }

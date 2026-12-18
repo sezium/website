@@ -6,14 +6,16 @@ const PAGES = {
 };
 const root = new URL('..', document.currentScript.src);
 
+const url = (page) => new URL(page, root);
+
 const button = ([name, page]) =>
-  `<button type="button" class="button" data-href="${new URL(page, root)}">${name}</button>`;
+  `<button type="button" class="button" data-href="${url(page)}">${name}</button>`;
 
 customElements.define('nav-bar', class extends HTMLElement {
   connectedCallback() {
     this.innerHTML = `
       <div class="card"><div class="card-footer"><nav class="card-row">
-        <button type="button" class="arrow-button"><span>Sezium</span></button>
+        <a class="arrow-button" href="${url('playground.html#random')}" title="Open a random card"><span>Random</span></a>
         <div class="nav-links">${Object.entries(PAGES).map(button).join('')}</div>
       </nav></div></div>`;
     this.onclick = ({ target }) => {

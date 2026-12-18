@@ -152,6 +152,7 @@ nav-bar { display: block; width: 100%; }
 
 .arrow-button {
   position: relative;
+  text-decoration: none;
   display: inline-flex;
   align-items: center;
   justify-content: flex-end;

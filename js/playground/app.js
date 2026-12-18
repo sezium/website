@@ -17,8 +17,14 @@ function entryNode(entry) {
   return node;
 }
 
+function openRandomCard() {
+  const links = [...tree.querySelectorAll('a')];
+  location.replace(links[Math.floor(Math.random() * links.length)].hash);
+}
+
 function show() {
   const [category, file, card] = location.hash.slice(1).split('/');
+  if (category === 'random') return openRandomCard();
   const entry = entries.get(`${category}/${file}`) ?? entries.values().next().value;
   if (!entry) return;
 
@@ -40,8 +46,8 @@ function show() {
 try {
   const categories = await loadCategories();
   tree.append(...categories.map(({ name, entries }) => folder(name, ...entries.map(entryNode))));
-  show();
   addEventListener('hashchange', show);
+  show();
 } catch (error) {
   view.textContent = `Could not load entries (${error.message}). Serve the site over HTTP.`;
 }
