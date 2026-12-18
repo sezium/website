@@ -43,6 +43,14 @@ function show() {
   view.querySelectorAll('play-card')[card]?.scrollIntoView();
 }
 
+const goUp = document.querySelector('.go-up');
+const bottomMargin = () => parseFloat(getComputedStyle(document.body).marginBottom);
+const updateGoUp = () => {
+  goUp.hidden = view.getBoundingClientRect().bottom + scrollY + bottomMargin() <= innerHeight;
+};
+new ResizeObserver(updateGoUp).observe(document.documentElement);
+new ResizeObserver(updateGoUp).observe(document.body);
+
 try {
   const categories = await loadCategories();
   tree.append(...categories.map(({ name, entries }) => folder(name, ...entries.map(entryNode))));
