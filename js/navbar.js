@@ -15,7 +15,11 @@ customElements.define('nav-bar', class extends HTMLElement {
   connectedCallback() {
     this.innerHTML = `
       <div class="card"><div class="card-footer"><nav class="card-row">
-        <a class="arrow-button" href="${url('playground.html#random')}" title="Open a random card">Random</a>
+      <a href="${url('playground.html#random')}" class="arrow-button"
+         style="text-decoration: none;"
+         title="Open a random card">
+        Random
+      </a>
         <div class="nav-links">${Object.entries(PAGES).map(button).join('')}</div>
       </nav></div></div>`;
     this.onclick = ({ target }) => {
