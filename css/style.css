@@ -34,6 +34,8 @@ body {
 b { color: var(--txttitle); }
 p { white-space: pre-line; }
 
+ul { padding: 0px 16px; }
+
 a { color: var(--link); text-decoration: none; transition: color 0.15s; }
 a:hover {
   text-decoration: underline;
