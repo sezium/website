@@ -269,6 +269,7 @@ nav-bar .button { flex: none; }
 .media { display: block; width: 100%; height: auto; }
 .media-inline { width: 100%; height: auto; }
 .card-footer.contact { display: flex; align-items: center; width: 100%; margin: auto; text-align: left; }
+.card-footer.image { margin-top: 0px; padding: 8px; text-align: right; background-color: var(--bg0); }
 
 @media (max-width: 768px) {
   .card-row:not(nav) { flex-direction: column; }
