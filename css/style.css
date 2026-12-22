@@ -261,9 +261,6 @@ nav-bar .arrow-button { flex: 0 1 276px; min-width: min-content; height: 35px; }
 .nav-links { display: flex; flex: none; gap: 8px; margin-left: auto; }
 nav-bar .button { flex: none; }
 
-.flex-2 { flex: 2; }
-.flex-2-5 { flex: 2.5; }
-.flex-5 { flex: 5; }
 .flex-full { flex: 100%; }
 .card--narrow { width: min(384px, 100%); margin: 0 auto; text-align: center; }
 .center-row { display: flex; align-items: center; height: 100%; }
