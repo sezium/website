@@ -29,4 +29,4 @@ math-plot svg { display: block; width: 100%; background: var(--bg0); }
 .go-up[hidden] { display: none; }
 #entry .card-footer { text-align: left; }
 #entry .card-footer p + p { margin-top: 8px; }
-.mark { width: 1em; height: 1em; margin-right: 6px; vertical-align: -0.15em; image-rendering: pixelated; }
+.mark { width: auto; height: 0.73em; height: 1.067cap; margin-right: 6px; vertical-align: baseline; vertical-align: -0.033cap; image-rendering: pixelated; }
