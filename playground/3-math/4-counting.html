@@ -12,6 +12,9 @@
   <p><b>Theorem.</b> Invertible $\Leftrightarrow$ bijective.</p>
   <p><b>(⇒)</b> $f(a)=f(a')$ gives $a=g(f(a))=g(f(a'))=a'$; each $b$ equals $f(g(b))$.</p>
   <p><b>(⇐)</b> Let $g(b)$ be the only $a$ with $f(a)=b$.</p>
+  <footer>
+    <p><img class="mark" src="images/danger-icon.png" alt="Required condition">Both $g\circ f=\mathrm{Id}_A$ and $f\circ g=\mathrm{Id}_B$ are needed.</p>
+  </footer>
 </play-card>
 
 <play-card title="Finite and infinite sets">
@@ -20,6 +23,9 @@
   <p>$A$ is <b>infinite</b> if it is not finite, equivalently if some $f:A\to A$ is injective but not surjective.</p>
   <p>$n\mapsto 2n$ shows that $\mathbb N$ is infinite.</p>
   <p>If $A,B$ are finite with $|A|=|B|$, then $f:A\to B$ is injective iff surjective.</p>
+  <footer>
+    <p><img class="mark" src="images/danger-icon.png" alt="Required condition">"Injective iff surjective" needs <b>finite</b> sets of the same size. On $\mathbb N$, $n\mapsto 2n$ is only injective.</p>
+  </footer>
 </play-card>
 
 <play-card title="Induction">
@@ -28,6 +34,9 @@
   <p>In the <b>strong form</b> one assumes $P(n_0),\dots,P(k)$.</p>
   <p><b>Example.</b> $\sum_{i=0}^{n}i=\frac{n(n+1)}2$.</p>
   <p>True for $0$; adding $k+1$ to $\frac{k(k+1)}2$ gives $\frac{(k+1)(k+2)}2$.</p>
+  <footer>
+    <p><img class="mark" src="images/danger-icon.png" alt="Required condition">You need both the base and the step: one alone proves nothing.</p>
+  </footer>
 </play-card>
 
 <play-card title="Classic sums">
@@ -36,6 +45,9 @@
   <p>All these are proved by induction, adding the next term to both sides.</p>
   $$\sum_{i=0}^n i^2=\tfrac{n(n+1)(2n+1)}6\qquad\sum_{i=0}^n i^3=\left(\tfrac{n(n+1)}2\right)^2\qquad\sum_{i=0}^n q^i=\tfrac{1-q^{n+1}}{1-q}\ (q\ne1)$$
   <p><b>Step for the last.</b> $\frac{1-q^{k+1}}{1-q}+q^{k+1}=\frac{1-q^{k+2}}{1-q}$.</p>
+  <footer>
+    <p><img class="mark" src="images/danger-icon.png" alt="Required condition">The geometric formula needs $q\ne1$. If $q=1$ the sum is $n+1$.</p>
+  </footer>
 </play-card>
 
 <play-card title="Sequences and recursion">
@@ -61,6 +73,9 @@
   <p>$|A\cup B\cup C|=|A|+|B|+|C|-|A\cap B|-|A\cap C|-|B\cap C|+|A\cap B\cap C|$</p>
   <p><b>Proof.</b> Common elements are counted twice, so subtract them once.</p>
   <p>For three sets apply this to $(A\cup B)\cup C$ and distribute.</p>
+  <footer>
+    <p><img class="mark" src="images/warning-icon.png" alt="Warning">Add sizes directly only if the sets are disjoint.</p>
+  </footer>
 </play-card>
 
 <play-card title="Which formula do I use?">
@@ -87,6 +102,9 @@
   <p><b>With repetition:</b> every position has all $n$ choices, so $n^k$.</p>
   <p><b>Example.</b> PINs of $5$ digits: $10^5$.</p>
   <p>In terms of functions $A\to B$, with $|A|=k,|B|=n$: $n^k$ counts all of them, $D(n,k)$ the injective ones.</p>
+  <footer>
+    <p><img class="mark" src="images/warning-icon.png" alt="Warning">A number cannot start with $0$: the first digit has only $9$ choices.</p>
+  </footer>
 </play-card>
 
 <play-card title="Combinations (order does not matter)">
@@ -98,6 +116,10 @@
   <p>You only decide how many times each of the $n$ objects is taken.</p>
   <p><b>Why.</b> Write $k$ stars split by $n-1$ bars, then choose which of the $n+k-1$ symbols are stars.</p>
   <p><b>Example.</b> $5$ identical sweets to $2$ children: $\binom65=6$.</p>
+  <footer>
+    <p><img class="mark" src="images/warning-icon.png" alt="Warning">"At least one" is often easier by counting the complement: total minus "none".</p>
+    <p><img class="mark" src="images/warning-icon.png" alt="Warning">Splitting into groups of equal size with no names: divide by the number of ways to reorder the groups.</p>
+  </footer>
 </play-card>
 
 <play-card title="Properties of binomials">

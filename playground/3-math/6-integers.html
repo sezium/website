@@ -10,6 +10,9 @@
   <p><b>Definition.</b> For $b\ne0$ there are unique $q,r$ with $a=bq+r$ and $0\le r\lt|b|$.</p>
   <p><b>Existence.</b> Take as $r$ the least natural number of the form $a-bq$; if $r\ge|b|$, subtracting $|b|$ gives a smaller one.</p>
   <p><b>Uniqueness.</b> Two solutions give $b(q-q')=r'-r$ with $|r'-r|\lt|b|$, so both sides are $0$.</p>
+  <footer>
+    <p><img class="mark" src="images/warning-icon.png" alt="Warning">The remainder is never negative: $-97=(-6)\cdot17+5$.</p>
+  </footer>
 </play-card>
 
 <play-card title="GCD and Euclid">
@@ -39,6 +42,9 @@
   <p>(⇐) If $c=dk$ and $at+bs=d$, then $(tk,sk)$ works.</p>
   <p><b>All solutions:</b> $x=x_0-\frac bd t,\ y=y_0+\frac ad t$.</p>
   <p>If $(x,y)$ solves it, $\frac ad(x-x_0)=-\frac bd(y-y_0)$ with $\frac ad,\frac bd$ coprime, so $\frac bd\mid x-x_0$.</p>
+  <footer>
+    <p><img class="mark" src="images/warning-icon.png" alt="Warning">Bézout solves $ax+by=d$: multiply the solution by $\frac cd$ to get $c$.</p>
+  </footer>
 </play-card>
 
 <play-card title="Congruences">
@@ -48,6 +54,9 @@
   <p>$a-c=(a-b)+(b-c)$ gives transitivity.</p>
   <p>$a\equiv b$ iff they have the same remainder mod $m$.</p>
   <p><b>Compatibility.</b> If $a\equiv b,\ c\equiv d$ then $a+c\equiv b+d$ and $ac-bd=a(c-d)+d(a-b)\equiv0$.</p>
+  <footer>
+    <p><img class="mark" src="images/destroyed-icon.png" alt="False">You cannot always cancel: $2\cdot1\equiv2\cdot4\pmod 6$, but $1\not\equiv4$.</p>
+  </footer>
 </play-card>
 
 <play-card title="Euler's theorem">
@@ -57,4 +66,7 @@
   <p><b>Proof.</b> Multiplying the invertible classes by $a$ permutes them.</p>
   <p>Take the product of all of them and cancel it.</p>
   <p>Example: $\varphi(19)=18$, so $35^{183}\equiv35^3\equiv(-3)^3\equiv11\pmod{19}$.</p>
+  <footer>
+    <p><img class="mark" src="images/danger-icon.png" alt="Required condition">Only if $\gcd(a,m)=1$.</p>
+  </footer>
 </play-card>

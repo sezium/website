@@ -17,12 +17,18 @@
 <play-card title="Preimage">
   <p><b>Definition.</b> For $Y\subseteq B$, the <b>preimage</b> of $Y$ is $f^{-1}(Y)=\{a\in A\mid f(a)\in Y\}$.</p>
   <p>With $f(x)=x^2$ on $\mathbb R$: $f^{-1}(\{0\})=\{0\}$, $f^{-1}(\{1\})=\{-1,1\}$, $f^{-1}(\{-1,-3\})=\emptyset$.</p>
+  <footer>
+    <p><img class="mark" src="images/warning-icon.png" alt="Warning">$f^{-1}(Y)$ is a set and exists even if $f$ has no inverse.</p>
+  </footer>
 </play-card>
 
 <play-card title="Images and preimages">
   <p><b>Definition.</b> Here $f:A\to B$, with $X,X'\subseteq A$ and $Y,Y'\subseteq B$.</p>
   <ul><li>$f(X\cap X')\subseteq f(X)\cap f(X')$</li><li>$f(X\cup X')=f(X)\cup f(X')$</li><li>$f^{-1}(Y\cap Y')=f^{-1}(Y)\cap f^{-1}(Y')$</li><li>$f^{-1}(Y\cup Y')=f^{-1}(Y)\cup f^{-1}(Y')$</li></ul>
   <p>The first can be strict: with $a^2$, $X=\{0,2\}$, $X'=\{0,-2\}$ we get $\{0\}$ against $\{0,4\}$.</p>
+  <footer>
+    <p><img class="mark" src="images/destroyed-icon.png" alt="False">$f(X\cap X')=f(X)\cap f(X')$ is false in general: take $x^2$ with $\{0,2\}$ and $\{0,-2\}$.</p>
+  </footer>
 </play-card>
 
 <play-card title="Proofs for images">
@@ -46,6 +52,9 @@
 <play-card title="Surjective">
   <p><b>Definition.</b> $f$ is <b>surjective</b> (onto) if $\forall b\in B\ \exists a\in A: f(a)=b$, that is $f(A)=B$.</p>
   <ul><li>$5z+4$ is not surjective on $\mathbb Z$ ($b=0$ needs $a=-\frac45$), but it is on $\mathbb Q$.</li><li>$s^4+3$ on $\mathbb R$ is not: its values are $\ge3$.</li><li>$2a^3-\frac12$ on $\mathbb R$ is.</li></ul>
+  <footer>
+    <p><img class="mark" src="images/warning-icon.png" alt="Warning">It depends on the codomain: always check which set you must reach.</p>
+  </footer>
 </play-card>
 
 <play-card title="Bijective">

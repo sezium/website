@@ -27,3 +27,6 @@ math-plot svg { display: block; width: 100%; background: var(--bg0); }
 #entry th, #entry td { border: 1px solid black; padding: 2px 10px; text-align: center; }
 .go-up { align-self: flex-end; width: 140px; height: 35px; }
 .go-up[hidden] { display: none; }
+#entry .card-footer { text-align: left; }
+#entry .card-footer p + p { margin-top: 8px; }
+.mark { width: 1em; height: 1em; margin-right: 6px; vertical-align: -0.15em; image-rendering: pixelated; }

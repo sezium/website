@@ -7,6 +7,9 @@
   <p><b>Definition.</b> $\forall$ “for all” is the <b>universal</b> quantifier, $\exists$ “there exists” the <b>existential</b> one. $\exists!$ means “exactly one”.</p>
   <p>$\neg(\forall x\,P(x))\Leftrightarrow\exists x\,\neg P(x)$ and $\neg(\exists x\,P(x))\Leftrightarrow\forall x\,\neg P(x)$: one counterexample refutes a “for all”.</p>
   <p><b>Order matters</b>: in $\forall x\,\exists y\,\forall a$, $y$ may depend on $x$ but not on $a$.</p>
+  <footer>
+    <p><img class="mark" src="images/warning-icon.png" alt="Warning">Do not swap $\forall$ and $\exists$: the meaning changes. Negating swaps them <b>and</b> negates the statement.</p>
+  </footer>
 </play-card>
 
 <play-card title="Negation, AND, OR">
@@ -22,6 +25,10 @@
   <p><b>Definition.</b> The <b>implication</b> $P\to Q$ is false only when $P$ is true and $Q$ is false. The <b>biconditional</b> $P\leftrightarrow Q$ is true when both have the same value.</p>
   <p>$P\to Q$ equals $\neg P\vee Q$. $P\leftrightarrow Q$ equals $(P\to Q)\wedge(Q\to P)$.</p>
   <table><tr><th>$P$</th><th>$Q$</th><th>$P\to Q$</th><th>$Q\to P$</th><th>$P\leftrightarrow Q$</th></tr><tr><td>T</td><td>T</td><td>T</td><td>T</td><td>T</td></tr><tr><td>T</td><td>F</td><td>F</td><td>T</td><td>F</td></tr><tr><td>F</td><td>T</td><td>T</td><td>F</td><td>F</td></tr><tr><td>F</td><td>F</td><td>T</td><td>T</td><td>T</td></tr></table>
+  <footer>
+    <p><img class="mark" src="images/warning-icon.png" alt="Warning">A false hypothesis makes $P\to Q$ true.</p>
+    <p><img class="mark" src="images/destroyed-icon.png" alt="False">$P\to Q$ is not equivalent to the converse $Q\to P$.</p>
+  </footer>
 </play-card>
 
 <play-card title="Logical equivalence">

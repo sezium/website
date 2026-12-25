@@ -4,6 +4,9 @@
   <p>It is a field.</p>
   <p>With $i=(0,1)$ we get $i^2=-1$ and $(a,b)=a+bi$; $a=\mathrm{Re}\,z$, $b=\mathrm{Im}\,z$.</p>
   <p>Powers of $i$ have period 4.</p>
+  <footer>
+    <p><img class="mark" src="images/warning-icon.png" alt="Warning">$\mathrm{Im}\,z$ is the real number $b$, not $bi$.</p>
+  </footer>
 </play-card>
 
 <play-card title="Conjugate and modulus">
@@ -20,6 +23,10 @@
   <p>$(M_{m\times n}(K),+)$ is an abelian group.</p>
   <p>For $A$ of type $m\times n$ and $B$ of type $n\times p$: $(AB)_{ij}=\sum_{k=1}^n a_{ik}b_{kj}$.</p>
   <p>$(M_n(K),+,\cdot)$ is a ring with unit $\mathrm{Id}_n$, non-commutative for $n\gt1$.</p>
+  <footer>
+    <p><img class="mark" src="images/danger-icon.png" alt="Required condition">$AB$ exists only if the columns of $A$ equal the rows of $B$.</p>
+    <p><img class="mark" src="images/destroyed-icon.png" alt="False">$AB=BA$ is false in general.</p>
+  </footer>
 </play-card>
 
 <play-card title="Determinant">
@@ -35,4 +42,7 @@
   <p><b>Theorem.</b> Invertible iff $\det A\ne0$, and then $A^{-1}=\frac1{\det A}(C_{ij})^t$.</p>
   <p><b>Proof.</b> (⇒) By Binet, $\det A\cdot\det A^{-1}=\det\mathrm{Id}=1$.</p>
   <p>(⇐) By Laplace, $A(C_{ij})^t=(\det A)\,\mathrm{Id}$ (off the diagonal it expands a determinant with two equal rows).</p>
+  <footer>
+    <p><img class="mark" src="images/warning-icon.png" alt="Warning">Do not forget to transpose the cofactor matrix.</p>
+  </footer>
 </play-card>

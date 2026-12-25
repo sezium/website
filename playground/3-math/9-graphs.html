@@ -25,6 +25,9 @@
   <p>(⇐) Walk until stuck: you are back at the start.</p>
   <p>Splice in circuits from unused edges.</p>
   <p>With two odd vertices, add a temporary edge (through a new vertex) between them.</p>
+  <footer>
+    <p><img class="mark" src="images/danger-icon.png" alt="Required condition">The graph must be connected.</p>
+  </footer>
 </play-card>
 
 <play-card title="Trees">
@@ -39,6 +42,9 @@
   <p><b>Proof.</b> (⇒) Connectedness and handshake.</p>
   <p>(⇐) Induction: for $n\gt2$ some $d_i=1$ and some $d_j\ge2$.</p>
   <p>Remove the 1, lower $d_j$ by one, build the tree, then hang a leaf on $j$.</p>
+  <footer>
+    <p><img class="mark" src="images/danger-icon.png" alt="Required condition">The sum alone is not enough: every degree must be at least $1$.</p>
+  </footer>
 </play-card>
 
 <play-card title="Bipartite graphs">
@@ -54,4 +60,7 @@
   <p><i>The question is whether some drawing avoids crossings, not whether this one does.</i></p>
   <p><b>Definition.</b> $G$ is <b>planar</b> if it can be drawn in the plane with no crossing edges.</p>
   <p><b>Kuratowski.</b> Planar iff it contains no subdivision of $K_5$ or $K_{3,3}$ (a subdivision puts new vertices on edges).</p>
+  <footer>
+    <p><img class="mark" src="images/warning-icon.png" alt="Warning">A drawing with crossings does not prove that a graph is not planar.</p>
+  </footer>
 </play-card>
