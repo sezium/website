@@ -1,0 +1,15 @@
+<play-card title="Relations">
+  <p><b>Definition.</b> A <b>relation</b> on $A\ne\emptyset$ is a subset $R\subseteq A\times A$; $aRb$ means $(a,b)\in R$.</p>
+  <ul><li><b>Reflexive:</b> $aRa$</li><li><b>Symmetric:</b> $aRb\Rightarrow bRa$</li><li><b>Antisymmetric:</b> $aRb\wedge bRa\Rightarrow a=b$</li><li><b>Transitive:</b> $aRb\wedge bRc\Rightarrow aRc$</li></ul>
+</play-card>
+
+<play-card title="Orders">
+  <p><b>Definition.</b> A <b>partial order</b> is reflexive, antisymmetric and transitive. It is <b>total</b> if $aRb$ or $bRa$ always holds.</p>
+  <p>$(\mathbb N,\le)$ is total; $(\mathcal P(A),\subseteq)$ is partial.</p>
+  <b>Divisibility on $\mathbb N$.</b> $a=a\cdot1$. If $b=ax,\ a=by$ then $a=axy$, so $a=0=b$ or $x=y=1$. If $b=ax,\ c=by$ then $c=a(xy)$.
+</play-card>
+
+<play-card title="Equivalence classes">
+  <p><b>Definition.</b> An <b>equivalence relation</b> is reflexive, symmetric and transitive. The <b>class</b> of $a$ is $[a]=\{x\in A\mid xRa\}$; the <b>quotient</b> $A/R$ is the set of classes.</p>
+  <b>Theorem.</b> The classes partition $A$. Each is non-empty since $a\in[a]$. If $x\in[a]\cap[b]$, then $aRx$ and $xRb$, so $aRb$ and $[a]=[b]$.
+</play-card>

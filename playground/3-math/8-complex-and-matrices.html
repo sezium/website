@@ -1,0 +1,28 @@
+<play-card title="Complex numbers">
+  <p><b>Definition.</b> $\mathbb C=\mathbb R\times\mathbb R$ with $(a,b)+(c,d)=(a+c,b+d)$ and $(a,b)(c,d)=(ac-bd,ad+bc)$. It is a field.</p>
+  <p>With $i=(0,1)$ we get $i^2=-1$ and $(a,b)=a+bi$; $a=\mathrm{Re}\,z$, $b=\mathrm{Im}\,z$. Powers of $i$ have period 4.</p>
+</play-card>
+
+<play-card title="Conjugate and modulus">
+  <p><b>Definition.</b> $\overline z=a-bi$ and $|z|=\sqrt{a^2+b^2}$.</p>
+  <p>$\overline{z+w}=\overline z+\overline w$, $\overline{zw}=\overline z\,\overline w$, $z+\overline z=2\,\mathrm{Re}\,z$.</p>
+  <b>Inverse.</b> $z\overline z=(a+bi)(a-bi)=a^2+b^2=|z|^2$, so for $z\ne0$: $z^{-1}=\frac{\overline z}{|z|^2}$.
+</play-card>
+
+<play-card title="Matrices">
+  <p><b>Definition.</b> An $m\times n$ <b>matrix</b> over a field $K$ is a table $(a_{ij})$. The <b>transpose</b> is $A^t=(a_{ji})$. $(M_{m\times n}(K),+)$ is an abelian group.</p>
+  <p>For $A$ of type $m\times n$ and $B$ of type $n\times p$: $(AB)_{ij}=\sum_{k=1}^n a_{ik}b_{kj}$.</p>
+  <p>$(M_n(K),+,\cdot)$ is a ring with unit $\mathrm{Id}_n$, non-commutative for $n\gt1$.</p>
+</play-card>
+
+<play-card title="Determinant">
+  <p><b>Definition.</b> $\det(a)=a$, and for any row $i$ (or any column): $\det A=\sum_j(-1)^{i+j}a_{ij}\det A_{ij}$, where $A_{ij}$ drops row $i$ and column $j$.</p>
+  <p>$$\det\begin{pmatrix}a&b\\c&d\end{pmatrix}=ad-bc$$</p>
+  <p>The <b>cofactor</b> of $a_{ij}$ is $C_{ij}=(-1)^{i+j}\det A_{ij}$.</p>
+</play-card>
+
+<play-card title="Inverse matrix">
+  <p><b>Definition.</b> $A\in M_n(K)$ is <b>invertible</b> if $AA^{-1}=A^{-1}A=\mathrm{Id}_n$.</p>
+  <b>Theorem.</b> Invertible iff $\det A\ne0$, and then $A^{-1}=\frac1{\det A}(C_{ij})^t$.
+  <b>Proof.</b> (⇒) By Binet, $\det A\cdot\det A^{-1}=\det\mathrm{Id}=1$. (⇐) By Laplace, $A(C_{ij})^t=(\det A)\,\mathrm{Id}$ (off the diagonal it expands a determinant with two equal rows).
+</play-card>

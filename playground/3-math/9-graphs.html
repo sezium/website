@@ -1,0 +1,37 @@
+<play-card title="Graphs">
+  <p><b>Definition.</b> A <b>simple graph</b> $G=(V,L)$ has vertices $V\ne\emptyset$ and edges $L$, two-element subsets of $V$. The <b>degree</b> $d(v)$ counts the edges at $v$.</p>
+  <p>No loops, no directions, no repeated edges, so $|L|\le\binom{|V|}2$. An <b>isomorphism</b> is a bijection of vertices preserving edges and non-edges.</p>
+  <p>$K_n$ is the <b>complete</b> graph: every pair joined.</p>
+</play-card>
+
+<play-card title="Handshake lemma">
+  <p><b>Definition.</b> In a finite graph $\sum_{v\in V}d(v)=2|L|$.</p>
+  <b>Proof.</b> Each edge adds 1 to the degree of both its ends.
+  <b>Corollary.</b> The number of odd-degree vertices is even, since the degree sum is even.
+</play-card>
+
+<play-card title="Paths and Euler">
+  <p><b>Definition.</b> A <b>path</b> is a walk with distinct edges; a <b>circuit</b> is a closed one. <b>Eulerian:</b> uses every edge once. <b>Hamiltonian:</b> visits every vertex once. $G$ is <b>connected</b> if any two vertices are joined.</p>
+  <b>Euler.</b> A connected graph has an Eulerian circuit iff all degrees are even; an open Eulerian path iff exactly two are odd.
+  <b>Proof.</b> (⇒) Each passage uses two edges. (⇐) Walk until stuck: you are back at the start. Splice in circuits from unused edges. With two odd vertices, add a temporary edge (through a new vertex) between them.
+</play-card>
+
+<play-card title="Trees">
+  <p><b>Definition.</b> A <b>tree</b> is a connected graph with no circuits.</p>
+  <p>Equivalent: a unique path joins any two vertices; connected with $|L|=|V|-1$; no circuits with $|L|=|V|-1$.</p>
+</play-card>
+
+<play-card title="Degrees of a tree">
+  <p><b>Definition.</b> For $n\ge2$, $d_1,\dots,d_n$ are the degrees of a tree iff all $d_i\ge1$ and $\sum d_i=2(n-1)$.</p>
+  <b>Proof.</b> (⇒) Connectedness and handshake. (⇐) Induction: for $n\gt2$ some $d_i=1$ and some $d_j\ge2$. Remove the 1, lower $d_j$ by one, build the tree, then hang a leaf on $j$.
+</play-card>
+
+<play-card title="Bipartite graphs">
+  <p><b>Definition.</b> $G$ is <b>bipartite</b> if $V$ splits into two non-empty parts and every edge joins them. $K_{m,n}$ has all such edges.</p>
+  <b>Theorem.</b> (two or more vertices) Bipartite iff no odd cycle. (⇒) A cycle alternates sides. (⇐) In each component colour by the parity of the distance from a fixed vertex; an edge inside one colour would give an odd cycle.
+</play-card>
+
+<play-card title="Planar graphs">
+  <p><b>Definition.</b> $G$ is <b>planar</b> if it can be drawn in the plane with no crossing edges.</p>
+  <b>Kuratowski.</b> Planar iff it contains no subdivision of $K_5$ or $K_{3,3}$ (a subdivision puts new vertices on edges).
+</play-card>

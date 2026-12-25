@@ -1,0 +1,63 @@
+<play-card title="Composition keeps properties">
+  <p><b>Definition.</b> Let $f:A\to B$ and $g:B\to C$.</p>
+  <b>Injective.</b> If $f,g$ are injective and $g(f(a))=g(f(a'))$, then $f(a)=f(a')$, so $a=a'$.
+  <b>Surjective.</b> If both are surjective and $c\in C$, take $b$ with $g(b)=c$ and $a$ with $f(a)=b$: then $g(f(a))=c$. Hence bijections compose to bijections.
+</play-card>
+
+<play-card title="Invertible functions">
+  <p><b>Definition.</b> $f:A\to B$ is <b>invertible</b> if some $g:B\to A$ has $g\circ f=\mathrm{Id}_A$ and $f\circ g=\mathrm{Id}_B$.</p>
+  <b>Theorem.</b> Invertible $\Leftrightarrow$ bijective.
+  <b>(⇒)</b> $f(a)=f(a')$ gives $a=g(f(a))=g(f(a'))=a'$; each $b$ equals $f(g(b))$. <b>(⇐)</b> Let $g(b)$ be the only $a$ with $f(a)=b$.
+</play-card>
+
+<play-card title="Finite and infinite sets">
+  <p><b>Definition.</b> $A\ne\emptyset$ is <b>finite</b> with $|A|=n$ if it is in bijection with $\{1,\dots,n\}$; $\emptyset$ has $0$ elements. $A$ is <b>infinite</b> if it is not finite, equivalently if some $f:A\to A$ is injective but not surjective.</p>
+  <p>$n\mapsto 2n$ shows that $\mathbb N$ is infinite. If $A,B$ are finite with $|A|=|B|$, then $f:A\to B$ is injective iff surjective.</p>
+</play-card>
+
+<play-card title="Induction">
+  <p><b>Definition.</b> To prove $P(n)$ for all $n\ge n_0$: prove $P(n_0)$, then $P(k)\Rightarrow P(k+1)$ for every $k\ge n_0$. In the <b>strong form</b> one assumes $P(n_0),\dots,P(k)$.</p>
+  <b>Example.</b> $\sum_{i=0}^{n}i=\frac{n(n+1)}2$. True for $0$; adding $k+1$ to $\frac{k(k+1)}2$ gives $\frac{(k+1)(k+2)}2$.
+</play-card>
+
+<play-card title="Classic sums">
+  <p><b>Definition.</b> $\sum_{i=0}^{n}a_i=a_0+\dots+a_n$. All these are proved by induction, adding the next term to both sides.</p>
+  <p>$$\sum_{i=0}^n i^2=\tfrac{n(n+1)(2n+1)}6\qquad\sum_{i=0}^n i^3=\left(\tfrac{n(n+1)}2\right)^2\qquad\sum_{i=0}^n q^i=\tfrac{1-q^{n+1}}{1-q}\ (q\ne1)$$</p>
+  <b>Step for the last.</b> $\frac{1-q^{k+1}}{1-q}+q^{k+1}=\frac{1-q^{k+2}}{1-q}$.
+</play-card>
+
+<play-card title="Sequences and recursion">
+  <p><b>Definition.</b> A <b>sequence</b> is a function on $\mathbb N$ (or part of it). It is <b>recursive</b> if each term is defined from earlier ones.</p>
+  <ul><li>$a_0=x,\ a_n=d\,a_{n-1}$ gives $a_n=d^nx$</li><li>$a_0=1,\ a_n=n\,a_{n-1}$ gives $a_n=n!$</li><li>Hanoi: $a_0=0,\ a_n=2a_{n-1}+1$ gives $a_n=2^n-1$</li></ul>
+  <b>Proof (Hanoi formula).</b> $a_{k+1}=2(2^k-1)+1=2^{k+1}-1$.
+</play-card>
+
+<play-card title="Fibonacci">
+  <p><b>Definition.</b> $F_0=0,\ F_1=1,\ F_n=F_{n-1}+F_{n-2}$.</p>
+  <p>It counts pairs of immortal rabbits. Binet: $F_n=\frac1{\sqrt5}\left[\left(\frac{1+\sqrt5}2\right)^n-\left(\frac{1-\sqrt5}2\right)^n\right]$.</p>
+</play-card>
+
+<play-card title="Counting rules">
+  <p><b>Definition.</b> <b>Sum rule:</b> for pairwise disjoint finite sets, sizes add. <b>Product rule:</b> $|A\times B|=|A|\cdot|B|$.</p>
+  <p>$|A\cup B|=|A|+|B|-|A\cap B|$</p>
+  <p>$|A\cup B\cup C|=|A|+|B|+|C|-|A\cap B|-|A\cap C|-|B\cap C|+|A\cap B\cap C|$</p>
+  <b>Proof.</b> Common elements are counted twice, so subtract them once. For three sets apply this to $(A\cup B)\cup C$ and distribute.
+</play-card>
+
+<play-card title="Arrangements">
+  <p><b>Definition.</b> Ordered choices of $k$ out of $n$. Without repetition: $D(n,k)=\frac{n!}{(n-k)!}$. With repetition: $n^k$.</p>
+  <p>There are $n,n-1,\dots,n-k+1$ choices in turn. $n^k$ counts all functions $A\to B$ with $|A|=k,|B|=n$; $D(n,k)$ the injective ones.</p>
+</play-card>
+
+<play-card title="Combinations">
+  <p><b>Definition.</b> Unordered choices of $k$ out of $n$. Without repetition: $\binom nk=\frac{n!}{k!(n-k)!}$. With repetition: $\binom{n+k-1}{k}$.</p>
+  <p>Each subset can be ordered in $k!$ ways, so $\binom nk=D(n,k)/k!$. Also $\binom nk=\binom n{n-k}$.</p>
+  <b>Pascal.</b> $\binom{n+1}k=\binom nk+\binom n{k-1}$: a subset either avoids the new element or contains it.
+</play-card>
+
+<play-card title="Binomial theorem and power set">
+  <p><b>Definition.</b> $(x+y)^n=\sum_{k=0}^n\binom nk x^{n-k}y^k$.</p>
+  <b>Theorem.</b> $|A|=n\Rightarrow|\mathcal P(A)|=2^n$.
+  <b>Proof by induction.</b> $|\mathcal P(\emptyset)|=1$. With a new element $a$, subsets either omit $a$ ($2^k$) or are one of those plus $a$ ($2^k$): total $2^{k+1}$.
+  <b>Second proof.</b> $\sum_k\binom nk=(1+1)^n$.
+</play-card>
