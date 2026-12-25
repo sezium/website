@@ -1,45 +1,66 @@
 <play-card title="Operations">
-  <p><b>Definition.</b> An <b>operation</b> on $A\ne\emptyset$ is a function $*:A\times A\to A$; $(A,*)$ is an <b>algebraic structure</b>. It may be associative or commutative.</p>
-  <p>$(\mathbb N,-)$ is not a structure; $(\mathbb Z,-)$ is, but not associative. Composition is associative, in general not commutative.</p>
+  <p><i>An operation takes two elements and returns one that is still in the set.</i></p>
+  <p><b>Definition.</b> An <b>operation</b> on $A\ne\emptyset$ is a function $*:A\times A\to A$; $(A,*)$ is an <b>algebraic structure</b>.</p>
+  <p>It may be associative or commutative.</p>
+  <p>$(\mathbb N,-)$ is not a structure; $(\mathbb Z,-)$ is, but not associative.</p>
+  <p>Composition is associative, in general not commutative.</p>
 </play-card>
 
 <play-card title="Neutral element and inverses">
-  <p><b>Definition.</b> $e$ is <b>neutral</b> if $a*e=e*a=a$. $a'$ is an <b>inverse</b> of $a$ if $a*a'=a'*a=e$. A <b>monoid</b> is associative with a neutral element.</p>
-  <b>Neutral is unique:</b> $e_1=e_1*e_2=e_2$.
-  <b>Inverse is unique</b> (associative case): $x=x*(a*y)=(x*a)*y=y$. Also $(a*b)^{-1}=b^{-1}*a^{-1}$.
+  <p><i>The neutral element changes nothing; an inverse brings you back to it.</i></p>
+  <p><b>Definition.</b> $e$ is <b>neutral</b> if $a*e=e*a=a$.</p>
+  <p>$a'$ is an <b>inverse</b> of $a$ if $a*a'=a'*a=e$.</p>
+  <p>A <b>monoid</b> is associative with a neutral element.</p>
+  <p><b>Neutral is unique:</b> $e_1=e_1*e_2=e_2$.</p>
+  <p><b>Inverse is unique</b> (associative case): $x=x*(a*y)=(x*a)*y=y$.</p>
+  <p>Also $(a*b)^{-1}=b^{-1}*a^{-1}$.</p>
 </play-card>
 
 <play-card title="Groups and subgroups">
-  <p><b>Definition.</b> A <b>group</b> is a monoid where every element is invertible; <b>abelian</b> if commutative. $H\subseteq G$, $H\ne\emptyset$, is a <b>subgroup</b> ($H\le G$) if it is a group with the same operation.</p>
+  <p><i>A group is a set where every operation can be undone.</i></p>
+  <p><b>Definition.</b> A <b>group</b> is a monoid where every element is invertible; <b>abelian</b> if commutative.</p>
+  <p>$H\subseteq G$, $H\ne\emptyset$, is a <b>subgroup</b> ($H\le G$) if it is a group with the same operation.</p>
   <p>It is enough that $H$ is closed under $*$ and inverses: associativity is inherited and $e=h*h^{-1}\in H$.</p>
   <p>$(\mathbb Z,+)$ and $(\mathbb Q\setminus\{0\},\cdot)$ are groups; $(\mathbb N,+)$ is not.</p>
 </play-card>
 
 <play-card title="Cyclic groups and order">
-  <p><b>Definition.</b> $\langle g\rangle=\{g^t\mid t\in\mathbb Z\}$; $G$ is <b>cyclic</b> if $G=\langle g\rangle$. The <b>order</b> is $o(g)=|\langle g\rangle|$.</p>
+  <p><i>A cyclic group is built by repeating one element; its order says when the powers start again.</i></p>
+  <p><b>Definition.</b> $\langle g\rangle=\{g^t\mid t\in\mathbb Z\}$; $G$ is <b>cyclic</b> if $G=\langle g\rangle$.</p>
+  <p>The <b>order</b> is $o(g)=|\langle g\rangle|$.</p>
   <p>If $o(g)=m$ is finite: $g^m=e$, $\langle g\rangle=\{e,g,\dots,g^{m-1}\}$, and $g^s=g^t\iff s\equiv t\pmod m$.</p>
-  <b>Proof.</b> Let $m$ be least with $g^m=e$ and write $t=mq+r$: then $g^t=g^r$, and $g^0,\dots,g^{m-1}$ are distinct.
+  <p><b>Proof.</b> Let $m$ be least with $g^m=e$ and write $t=mq+r$: then $g^t=g^r$, and $g^0,\dots,g^{m-1}$ are distinct.</p>
 </play-card>
 
-<play-card title="Quotient structures and Z_n">
-  <p><b>Definition.</b> An equivalence $\sim$ is <b>compatible</b> with $*$ if $a\sim b,\ c\sim d\Rightarrow a*c\sim b*d$. Then $[a]*[c]=[a*c]$ is well defined on $A/\!\sim$.</p>
-  <p>Associativity, commutativity, neutral and inverses pass to the quotient. Hence $\mathbb Z_n$, the classes mod $n$, is an abelian group under $+$.</p>
+<play-card title="Integers modulo n">
+  <p><i>We compute with whole classes, so the result must not depend on the chosen representative.</i></p>
+  <p><b>Definition.</b> An equivalence $\sim$ is <b>compatible</b> with $*$ if $a\sim b,\ c\sim d\Rightarrow a*c\sim b*d$.</p>
+  <p>Then $[a]*[c]=[a*c]$ is well defined on $A/\!\sim$.</p>
+  <p>Associativity, commutativity, neutral and inverses pass to the quotient.</p>
+  <p>Hence $\mathbb Z_n$, the classes mod $n$, is an abelian group under $+$.</p>
 </play-card>
 
 <play-card title="Permutations">
+  <p><i>Here a permutation is a function that reshuffles the elements, so the order of composition matters.</i></p>
   <p><b>Definition.</b> $S_n$ is the group of bijections of $\{1,\dots,n\}$ under composition; $|S_n|=n!$.</p>
-  <p>$$f=\begin{pmatrix}1&2&3\\2&3&1\end{pmatrix}$$</p>
-  <p>In $f\circ g$ apply $g$ first. For $f^{-1}$ swap the two rows.</p>
+  $$f=\begin{pmatrix}1&2&3\\2&3&1\end{pmatrix}$$
+  <p>In $f\circ g$ apply $g$ first.</p>
+  <p>For $f^{-1}$ swap the two rows.</p>
 </play-card>
 
 <play-card title="Cycles and parity">
-  <p><b>Definition.</b> A <b>cycle</b> $(a_1\,a_2\dots a_k)$ sends each $a_i$ to the next and $a_k$ to $a_1$. A <b>transposition</b> is a 2-cycle.</p>
+  <p><i>A cycle shows where each element goes, one after the other.</i></p>
+  <p><b>Definition.</b> A <b>cycle</b> $(a_1\,a_2\dots a_k)$ sends each $a_i$ to the next and $a_k$ to $a_1$.</p>
+  <p>A <b>transposition</b> is a 2-cycle.</p>
   <p>Every permutation is a product of disjoint cycles, and $(a_1\dots a_k)=(a_1a_k)(a_1a_{k-1})\cdots(a_1a_2)$.</p>
-  <p>It is <b>even</b> or <b>odd</b> as the number of transpositions. Its order is the lcm of the disjoint cycle lengths.</p>
+  <p>It is <b>even</b> or <b>odd</b> as the number of transpositions.</p>
+  <p>Its order is the lcm of the disjoint cycle lengths.</p>
 </play-card>
 
 <play-card title="Rings and fields">
-  <p><b>Definition.</b> $(A,+,\cdot)$ is a <b>ring</b> if $(A,+)$ is an abelian group, $\cdot$ is associative and distributes over $+$. A <b>field</b> is a commutative ring with $1\ne0$ where every $a\ne0$ is invertible.</p>
+  <p><i>A ring allows $+,-,\cdot$; a field also allows division by non-zero elements.</i></p>
+  <p><b>Definition.</b> $(A,+,\cdot)$ is a <b>ring</b> if $(A,+)$ is an abelian group, $\cdot$ is associative and distributes over $+$.</p>
+  <p>A <b>field</b> is a commutative ring with $1\ne0$ where every $a\ne0$ is invertible.</p>
   <p>$\mathbb Z$ is a ring, not a field; $\mathbb Q,\mathbb R,\mathbb C$ are fields.</p>
-  <b>Theorem.</b> $\mathbb Z_p$ ($p$ prime) is a field: if $[a]\ne0$ then $ax+py=1$, so $[a][x]=[1]$.
+  <p><b>Theorem.</b> $\mathbb Z_p$ ($p$ prime) is a field: if $[a]\ne0$ then $ax+py=1$, so $[a][x]=[1]$.</p>
 </play-card>

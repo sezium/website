@@ -1,42 +1,60 @@
 <play-card title="Divisibility">
+  <p><i>$a\mid b$ means that $b$ splits into copies of $a$ with nothing left over.</i></p>
   <p><b>Definition.</b> $a\mid b$ if $b=ac$ for some $c\in\mathbb Z$.</p>
-  <b>Linear combinations.</b> If $c\mid a$ and $c\mid b$, then $c\mid ax+by$: with $a=ck,\ b=ch$ we get $ax+by=c(kx+hy)$.
+  <p><b>Linear combinations.</b> If $c\mid a$ and $c\mid b$, then $c\mid ax+by$: with $a=ck,\ b=ch$ we get $ax+by=c(kx+hy)$.</p>
   <p>If $a\mid b$ and $b\mid a$ with $a,b\ne0$, then $b=ac,\ a=bk$, so $ck=1$ and $a=\pm b$.</p>
 </play-card>
 
 <play-card title="Division theorem">
+  <p><i>$q$ is how many times $b$ fits into $a$, $r$ is what is left.</i></p>
   <p><b>Definition.</b> For $b\ne0$ there are unique $q,r$ with $a=bq+r$ and $0\le r\lt|b|$.</p>
-  <b>Existence.</b> Take as $r$ the least natural number of the form $a-bq$; if $r\ge|b|$, subtracting $|b|$ gives a smaller one.
-  <b>Uniqueness.</b> Two solutions give $b(q-q')=r'-r$ with $|r'-r|\lt|b|$, so both sides are $0$.
+  <p><b>Existence.</b> Take as $r$ the least natural number of the form $a-bq$; if $r\ge|b|$, subtracting $|b|$ gives a smaller one.</p>
+  <p><b>Uniqueness.</b> Two solutions give $b(q-q')=r'-r$ with $|r'-r|\lt|b|$, so both sides are $0$.</p>
 </play-card>
 
 <play-card title="GCD and Euclid">
-  <p><b>Definition.</b> $d=\gcd(a,b)$ (not both zero) is the positive common divisor that every common divisor divides. $a,b$ are <b>coprime</b> if $d=1$.</p>
-  <b>Euclid.</b> $a=bq_1+r_1,\ b=r_1q_2+r_2,\ \dots$ The remainders decrease, so one is $0$. The last non-zero one, $r_m$, is the gcd.
-  <b>Proof.</b> Reading upwards, $r_m$ divides every remainder, then $a,b$. Reading downwards, a common divisor of $a,b$ divides every remainder.
+  <p><i>Use Euclid to find the gcd without factorising the numbers.</i></p>
+  <p><b>Definition.</b> $d=\gcd(a,b)$ (not both zero) is the positive common divisor that every common divisor divides.</p>
+  <p>$a,b$ are <b>coprime</b> if $d=1$.</p>
+  <p><b>Euclid.</b> $a=bq_1+r_1,\ b=r_1q_2+r_2,\ \dots$ The remainders decrease, so one is $0$.</p>
+  <p>The last non-zero one, $r_m$, is the gcd.</p>
+  <p><b>Proof.</b> Reading upwards, $r_m$ divides every remainder, then $a,b$.</p>
+  <p>Reading downwards, a common divisor of $a,b$ divides every remainder.</p>
 </play-card>
 
 <play-card title="Bézout and lcm">
-  <p><b>Definition.</b> <b>Bézout:</b> $\gcd(a,b)=ax+by$ for some $x,y\in\mathbb Z$. The <b>lcm</b> is the positive common multiple dividing all common multiples.</p>
-  <b>Proof.</b> Each Euclidean remainder is a combination of the two before it, hence of $a,b$.
+  <p><i>Run Euclid backwards to find $x$ and $y$.</i></p>
+  <p><b>Definition.</b> <b>Bézout:</b> $\gcd(a,b)=ax+by$ for some $x,y\in\mathbb Z$.</p>
+  <p>The <b>lcm</b> is the positive common multiple dividing all common multiples.</p>
+  <p><b>Proof.</b> Each Euclidean remainder is a combination of the two before it, hence of $a,b$.</p>
   <p>For $a,b\gt0$: $\gcd(a,b)\cdot\mathrm{lcm}(a,b)=ab$.</p>
 </play-card>
 
 <play-card title="Diophantine equations">
-  <p><b>Definition.</b> $ax+by=c$ with integer coefficients ($a,b$ not both zero), solved in $\mathbb Z$. Let $d=\gcd(a,b)$.</p>
-  <b>Theorem.</b> Solvable iff $d\mid c$. (⇒) $d$ divides $ax_0+by_0$. (⇐) If $c=dk$ and $at+bs=d$, then $(tk,sk)$ works.
-  <b>All solutions:</b> $x=x_0-\frac bd t,\ y=y_0+\frac ad t$. If $(x,y)$ solves it, $\frac ad(x-x_0)=-\frac bd(y-y_0)$ with $\frac ad,\frac bd$ coprime, so $\frac bd\mid x-x_0$.
+  <p><i>First check $d\mid c$, then find one solution with Bézout, then write them all.</i></p>
+  <p><b>Definition.</b> $ax+by=c$ with integer coefficients ($a,b$ not both zero), solved in $\mathbb Z$.</p>
+  <p>Let $d=\gcd(a,b)$.</p>
+  <p><b>Theorem.</b> Solvable iff $d\mid c$.</p>
+  <p>(⇒) $d$ divides $ax_0+by_0$.</p>
+  <p>(⇐) If $c=dk$ and $at+bs=d$, then $(tk,sk)$ works.</p>
+  <p><b>All solutions:</b> $x=x_0-\frac bd t,\ y=y_0+\frac ad t$.</p>
+  <p>If $(x,y)$ solves it, $\frac ad(x-x_0)=-\frac bd(y-y_0)$ with $\frac ad,\frac bd$ coprime, so $\frac bd\mid x-x_0$.</p>
 </play-card>
 
 <play-card title="Congruences">
-  <p><b>Definition.</b> $a\equiv b\pmod m$ if $m\mid a-b$, with $m\ge1$. It is an equivalence relation.</p>
-  <p>$a-c=(a-b)+(b-c)$ gives transitivity. $a\equiv b$ iff they have the same remainder mod $m$.</p>
-  <b>Compatibility.</b> If $a\equiv b,\ c\equiv d$ then $a+c\equiv b+d$ and $ac-bd=a(c-d)+d(a-b)\equiv0$.
+  <p><i>Think of a clock: numbers that differ by whole turns of length $m$ are the same.</i></p>
+  <p><b>Definition.</b> $a\equiv b\pmod m$ if $m\mid a-b$, with $m\ge1$.</p>
+  <p>It is an equivalence relation.</p>
+  <p>$a-c=(a-b)+(b-c)$ gives transitivity.</p>
+  <p>$a\equiv b$ iff they have the same remainder mod $m$.</p>
+  <p><b>Compatibility.</b> If $a\equiv b,\ c\equiv d$ then $a+c\equiv b+d$ and $ac-bd=a(c-d)+d(a-b)\equiv0$.</p>
 </play-card>
 
 <play-card title="Euler's theorem">
-  <p><b>Definition.</b> $\varphi(m)$ counts the integers in $\{1,\dots,m\}$ coprime to $m$.</p>
+  <p><i>Use it to reduce huge exponents modulo $m$.</i></p>
+  <p>$\varphi(m)$ counts the integers in $\{1,\dots,m\}$ coprime to $m$.</p>
   <p>If $\gcd(a,m)=1$ then $a^{\varphi(m)}\equiv1\pmod m$.</p>
-  <b>Proof.</b> Multiplying the invertible classes by $a$ permutes them. Take the product of all of them and cancel it.
+  <p><b>Proof.</b> Multiplying the invertible classes by $a$ permutes them.</p>
+  <p>Take the product of all of them and cancel it.</p>
   <p>Example: $\varphi(19)=18$, so $35^{183}\equiv35^3\equiv(-3)^3\equiv11\pmod{19}$.</p>
 </play-card>
