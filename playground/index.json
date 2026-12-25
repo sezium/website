@@ -8,7 +8,13 @@
   "3-math": [
     "1-sets",
     "2-logic",
-    "3-functions"
+    "3-functions",
+    "4-counting",
+    "5-relations",
+    "6-integers",
+    "7-algebraic-structures",
+    "8-complex-and-matrices",
+    "9-graphs"
   ],
   "4-cs": [
     "counting-bits"
