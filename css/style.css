@@ -126,6 +126,7 @@ nav-bar { display: block; width: 100%; }
 }
 
 .button {
+  user-select: none;
   display: flex;
   flex: 1;
   width: fit-content;
