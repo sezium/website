@@ -23,7 +23,7 @@ html {
 }
 
 body {
-  min-width: 320px;
+  min-width: 384px;
   font-family: "Titillium Web";
   width: min(1024px, 100% - 2 * var(--edge));
   margin: 32px 0 32px max(var(--edge), 50vw - 512px);
