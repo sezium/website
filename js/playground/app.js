@@ -43,6 +43,23 @@ function show() {
   view.querySelectorAll('play-card')[card]?.scrollIntoView();
 }
 
+const search = document.querySelector('.tree-search');
+let openBefore;
+search.addEventListener('input', () => {
+  const query = search.value.trim().toLowerCase();
+  const folders = [...tree.querySelectorAll('details')];
+  openBefore ??= folders.map((d) => d.open);
+  const matches = (node) => node.textContent.toLowerCase().includes(query);
+  tree.querySelectorAll('a').forEach((a) => {
+    a.hidden = !matches(a) && !matches(a.parentElement.querySelector('summary'));
+  });
+  folders.forEach((d, i) => {
+    d.hidden = query !== '' && !d.querySelector('a:not([hidden])');
+    d.open = query !== '' || openBefore[i];
+  });
+  if (!query) openBefore = undefined;
+});
+
 const goUp = document.querySelector('.go-up');
 const bottomMargin = () => parseFloat(getComputedStyle(document.body).marginBottom);
 const updateGoUp = () => {

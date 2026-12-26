@@ -37,3 +37,9 @@ math-plot svg { display: block; width: 100%; background: var(--bg0); }
     vertical-align: -0.5em;
     image-rendering: auto;
 }
+#tree a[hidden] { display: none; }
+.tree-search { width: 100%; margin-bottom: 8px; padding: 6px 8px; border: none; font: inherit; font-size: 14px; color: var(--txtctx); background: var(--bg0); box-shadow: var(--shadow-sunken); clip-path: var(--clip-sunken); }
+.graphs { display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; }
+.graphs figure { text-align: center; font-size: 13px; }
+.graphs svg { display: block; max-width: 100%; margin: 0 auto 4px; stroke: var(--txttitle); stroke-width: 2; fill: var(--hold); }
+.tree-search::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; }

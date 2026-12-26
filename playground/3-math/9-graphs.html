@@ -5,6 +5,9 @@
   <p>No loops, no directions, no repeated edges, so $|L|\le\binom{|V|}2$.</p>
   <p>An <b>isomorphism</b> is a bijection of vertices preserving edges and non-edges.</p>
   <p>$K_n$ is the <b>complete</b> graph: every pair joined.</p>
+  <div class="graphs">
+    <figure><svg viewBox="0 0 140 130" width="140" role="img" aria-label="A simple graph"><line x1="25" y1="30" x2="100" y2="20"/><line x1="100" y1="20" x2="115" y2="95"/><line x1="115" y1="95" x2="40" y2="105"/><line x1="40" y1="105" x2="25" y2="30"/><line x1="25" y1="30" x2="115" y2="95"/><circle cx="25" cy="30" r="6"/><circle cx="100" cy="20" r="6"/><circle cx="115" cy="95" r="6"/><circle cx="40" cy="105" r="6"/></svg><figcaption>A simple graph</figcaption></figure>
+  </div>
 </play-card>
 
 <play-card title="Handshake lemma">
@@ -34,6 +37,9 @@
   <p><i>A tree is the cheapest way to connect all vertices: removing any edge disconnects it.</i></p>
   <p><b>Definition.</b> A <b>tree</b> is a connected graph with no circuits.</p>
   <p>Equivalent: a unique path joins any two vertices; connected with $|L|=|V|-1$; no circuits with $|L|=|V|-1$.</p>
+  <div class="graphs">
+    <figure><svg viewBox="0 0 140 130" width="140" role="img" aria-label="A tree: 6 vertices, 5 edges"><line x1="70" y1="15" x2="35" y2="60"/><line x1="70" y1="15" x2="105" y2="60"/><line x1="35" y1="60" x2="15" y2="110"/><line x1="35" y1="60" x2="55" y2="110"/><line x1="105" y1="60" x2="105" y2="110"/><circle cx="70" cy="15" r="6"/><circle cx="35" cy="60" r="6"/><circle cx="105" cy="60" r="6"/><circle cx="15" cy="110" r="6"/><circle cx="55" cy="110" r="6"/><circle cx="105" cy="110" r="6"/></svg><figcaption>A tree: 6 vertices, 5 edges</figcaption></figure>
+  </div>
 </play-card>
 
 <play-card title="Degrees of a tree">
@@ -54,12 +60,19 @@
   <p><b>Theorem.</b> (two or more vertices) Bipartite iff no odd cycle.</p>
   <p>(⇒) A cycle alternates sides.</p>
   <p>(⇐) In each component colour by the parity of the distance from a fixed vertex; an edge inside one colour would give an odd cycle.</p>
+  <div class="graphs">
+    <figure><svg viewBox="0 0 140 130" width="140" role="img" aria-label="K₂,₃"><line x1="20" y1="25" x2="20" y2="105"/><line x1="20" y1="25" x2="70" y2="105"/><line x1="20" y1="25" x2="120" y2="105"/><line x1="120" y1="25" x2="20" y2="105"/><line x1="120" y1="25" x2="70" y2="105"/><line x1="120" y1="25" x2="120" y2="105"/><circle cx="20" cy="25" r="6"/><circle cx="120" cy="25" r="6"/><circle cx="20" cy="105" r="6"/><circle cx="70" cy="105" r="6"/><circle cx="120" cy="105" r="6"/></svg><figcaption>K₂,₃</figcaption></figure>
+  </div>
 </play-card>
 
 <play-card title="Planar graphs">
   <p><i>The question is whether some drawing avoids crossings, not whether this one does.</i></p>
   <p><b>Definition.</b> $G$ is <b>planar</b> if it can be drawn in the plane with no crossing edges.</p>
   <p><b>Kuratowski.</b> Planar iff it contains no subdivision of $K_5$ or $K_{3,3}$ (a subdivision puts new vertices on edges).</p>
+  <div class="graphs">
+    <figure><svg viewBox="0 0 140 130" width="140" role="img" aria-label="K₅ is not planar"><line x1="70" y1="13" x2="122" y2="51"/><line x1="70" y1="13" x2="102" y2="112"/><line x1="70" y1="13" x2="38" y2="112"/><line x1="70" y1="13" x2="18" y2="51"/><line x1="122" y1="51" x2="102" y2="112"/><line x1="122" y1="51" x2="38" y2="112"/><line x1="122" y1="51" x2="18" y2="51"/><line x1="102" y1="112" x2="38" y2="112"/><line x1="102" y1="112" x2="18" y2="51"/><line x1="38" y1="112" x2="18" y2="51"/><circle cx="70" cy="13" r="6"/><circle cx="122" cy="51" r="6"/><circle cx="102" cy="112" r="6"/><circle cx="38" cy="112" r="6"/><circle cx="18" cy="51" r="6"/></svg><figcaption>K₅ is not planar</figcaption></figure>
+    <figure><svg viewBox="0 0 140 130" width="140" role="img" aria-label="K₃,₃ is not planar"><line x1="20" y1="25" x2="20" y2="105"/><line x1="20" y1="25" x2="70" y2="105"/><line x1="20" y1="25" x2="120" y2="105"/><line x1="70" y1="25" x2="20" y2="105"/><line x1="70" y1="25" x2="70" y2="105"/><line x1="70" y1="25" x2="120" y2="105"/><line x1="120" y1="25" x2="20" y2="105"/><line x1="120" y1="25" x2="70" y2="105"/><line x1="120" y1="25" x2="120" y2="105"/><circle cx="20" cy="25" r="6"/><circle cx="70" cy="25" r="6"/><circle cx="120" cy="25" r="6"/><circle cx="20" cy="105" r="6"/><circle cx="70" cy="105" r="6"/><circle cx="120" cy="105" r="6"/></svg><figcaption>K₃,₃ is not planar</figcaption></figure>
+  </div>
   <footer>
     <p><img class="mark" src="images/warning-icon.png" alt="Warning">A drawing with crossings does not prove that a graph is not planar.</p>
   </footer>
