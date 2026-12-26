@@ -2,7 +2,8 @@
 #tree .card-content { flex: 0 1 auto; min-height: 0; overflow: auto; }
 
 @media (min-width: 1024px) {
-  :root { --column-left: max(304px, 50vw - 512px); }
+  :root { --column-left: max(304px, 50cqw - 512px); }
+  html:has(body.has-tree) { --bg-x: max(304px, 50% - 464px); }
   body.has-tree {
     position: relative;
     width: min(1024px, 100% - var(--column-left) - var(--edge));

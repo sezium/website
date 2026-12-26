@@ -17,16 +17,17 @@
 * { margin: 0; box-sizing: border-box; }
 
 html {
+  container-type: inline-size;
   min-height: 100%;
   background: repeating-conic-gradient(var(--bg0) 0% 25%, var(--fb0) 0% 50%)
-    max(0px, 51.68vw - 512px) 0 / 96px 96px;
+  calc(var(--bg-x, max(var(--edge), 50% - 464px)) + var(--edge)) 0 / 96px 96px;
 }
 
 body {
   min-width: 384px;
   font-family: "Titillium Web";
   width: min(1024px, 100% - 2 * var(--edge));
-  margin: 32px 0 32px max(var(--edge), 50vw - 512px);
+  margin: 32px 0 32px max(var(--edge), 50cqw - 512px);
   overflow-wrap: break-word;
   padding: 0;
 }
