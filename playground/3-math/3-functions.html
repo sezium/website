@@ -47,11 +47,17 @@
 <play-card title="Injective">
   <p><b>Definition.</b> $f$ is <b>injective</b> (one-to-one) if $f(a)=f(a')\Rightarrow a=a'$.</p>
   <ul><li>$3x+5$ on $\mathbb Z$ is injective.</li><li>$y^2+4$ and $|x|$ are not: $a$ and $-a$ share an image.</li><li>$cx+d$ on $\mathbb R$ is injective when $c\ne0$.</li><li>Each preimage $f^{-1}(\{b\})$ has at most one element.</li></ul>
+  <div class="graphs">
+    <figure><svg viewBox="0 0 180 130" width="180" role="img" aria-label="Injective, not surjective"><ellipse cx="30" cy="65" rx="22" ry="58"/><ellipse cx="150" cy="65" rx="22" ry="58"/><line x1="35" y1="33" x2="139" y2="18"/><path d="M139 18L131 23M139 18L130 15"/><line x1="35" y1="65" x2="139" y2="50"/><path d="M139 50L131 55M139 50L130 47"/><line x1="35" y1="97" x2="139" y2="112"/><path d="M139 112L130 115M139 112L131 107"/><circle cx="30" cy="33" r="5"/><circle cx="30" cy="65" r="5"/><circle cx="30" cy="97" r="5"/><circle cx="150" cy="17" r="5"/><circle cx="150" cy="49" r="5"/><circle cx="150" cy="81" r="5"/><circle cx="150" cy="113" r="5"/></svg><figcaption>Injective, not surjective</figcaption></figure>
+  </div>
 </play-card>
 
 <play-card title="Surjective">
   <p><b>Definition.</b> $f$ is <b>surjective</b> (onto) if $\forall b\in B\ \exists a\in A: f(a)=b$, that is $f(A)=B$.</p>
   <ul><li>$5z+4$ is not surjective on $\mathbb Z$ ($b=0$ needs $a=-\frac45$), but it is on $\mathbb Q$.</li><li>$s^4+3$ on $\mathbb R$ is not: its values are $\ge3$.</li><li>$2a^3-\frac12$ on $\mathbb R$ is.</li></ul>
+  <div class="graphs">
+    <figure><svg viewBox="0 0 180 130" width="180" role="img" aria-label="Surjective, not injective"><ellipse cx="30" cy="65" rx="22" ry="58"/><ellipse cx="150" cy="65" rx="22" ry="58"/><line x1="35" y1="17" x2="139" y2="32"/><path d="M139 32L130 35M139 32L131 27"/><line x1="35" y1="49" x2="139" y2="64"/><path d="M139 64L130 67M139 64L131 59"/><line x1="35" y1="81" x2="139" y2="66"/><path d="M139 66L131 71M139 66L130 63"/><line x1="35" y1="113" x2="139" y2="98"/><path d="M139 98L131 103M139 98L130 95"/><circle cx="30" cy="17" r="5"/><circle cx="30" cy="49" r="5"/><circle cx="30" cy="81" r="5"/><circle cx="30" cy="113" r="5"/><circle cx="150" cy="33" r="5"/><circle cx="150" cy="65" r="5"/><circle cx="150" cy="97" r="5"/></svg><figcaption>Surjective, not injective</figcaption></figure>
+  </div>
   <footer>
     <p><img class="mark" src="images/warning-icon.png" alt="Warning">It depends on the codomain: always check which set you must reach.</p>
   </footer>
@@ -60,6 +66,10 @@
 <play-card title="Bijective">
   <p><b>Definition.</b> $f$ is <b>bijective</b> if it is injective and surjective: $\forall b\in B\ \exists!\,a\in A: f(a)=b$.</p>
   <p>Surjectivity gives existence of $a$, injectivity its uniqueness.</p>
+  <div class="graphs">
+    <figure><svg viewBox="0 0 180 130" width="180" role="img" aria-label="Bijective"><ellipse cx="30" cy="65" rx="22" ry="58"/><ellipse cx="150" cy="65" rx="22" ry="58"/><line x1="35" y1="33" x2="139" y2="63"/><path d="M139 63L129 65M139 63L132 57"/><line x1="35" y1="65" x2="139" y2="35"/><path d="M139 35L132 41M139 35L129 33"/><line x1="35" y1="97" x2="139" y2="97"/><path d="M139 97L130 101M139 97L130 93"/><circle cx="30" cy="33" r="5"/><circle cx="30" cy="65" r="5"/><circle cx="30" cy="97" r="5"/><circle cx="150" cy="33" r="5"/><circle cx="150" cy="65" r="5"/><circle cx="150" cy="97" r="5"/></svg><figcaption>Bijective</figcaption></figure>
+  </div>
+  <p class="see">See also: <a href="#math/counting/1">Invertible functions</a></p>
 </play-card>
 
 <play-card title="Composition">

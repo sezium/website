@@ -4,6 +4,7 @@
   <p><b>Injective.</b> If $f,g$ are injective and $g(f(a))=g(f(a'))$, then $f(a)=f(a')$, so $a=a'$.</p>
   <p><b>Surjective.</b> If both are surjective and $c\in C$, take $b$ with $g(b)=c$ and $a$ with $f(a)=b$: then $g(f(a))=c$.</p>
   <p>Hence bijections compose to bijections.</p>
+  <p class="see">See also: <a href="#math/functions/10">Composition</a>, <a href="#math/functions/7">Injective</a></p>
 </play-card>
 
 <play-card title="Invertible functions">
@@ -12,6 +13,7 @@
   <p><b>Theorem.</b> Invertible $\Leftrightarrow$ bijective.</p>
   <p><b>(⇒)</b> $f(a)=f(a')$ gives $a=g(f(a))=g(f(a'))=a'$; each $b$ equals $f(g(b))$.</p>
   <p><b>(⇐)</b> Let $g(b)$ be the only $a$ with $f(a)=b$.</p>
+  <p class="see">See also: <a href="#math/functions/9">Bijective</a></p>
   <footer>
     <p><img class="mark" src="images/danger-icon.png" alt="Required condition">Both $g\circ f=\mathrm{Id}_A$ and $f\circ g=\mathrm{Id}_B$ are needed.</p>
   </footer>
@@ -45,6 +47,7 @@
   <p>All these are proved by induction, adding the next term to both sides.</p>
   $$\sum_{i=0}^n i^2=\tfrac{n(n+1)(2n+1)}6\qquad\sum_{i=0}^n i^3=\left(\tfrac{n(n+1)}2\right)^2\qquad\sum_{i=0}^n q^i=\tfrac{1-q^{n+1}}{1-q}\ (q\ne1)$$
   <p><b>Step for the last.</b> $\frac{1-q^{k+1}}{1-q}+q^{k+1}=\frac{1-q^{k+2}}{1-q}$.</p>
+  <p class="see">See also: <a href="#math/counting/3">Induction</a></p>
   <footer>
     <p><img class="mark" src="images/danger-icon.png" alt="Required condition">The geometric formula needs $q\ne1$. If $q=1$ the sum is $n+1$.</p>
   </footer>
@@ -126,6 +129,9 @@
   <p><b>Definition.</b> $\binom nk$ is the number of subsets with $k$ elements of a set with $n$.</p>
   <p><b>Symmetry:</b> $\binom nk=\binom n{n-k}$, since choosing who is in is choosing who stays out.</p>
   <p><b>Pascal:</b> $\binom{n+1}k=\binom nk+\binom n{k-1}$, since a subset either avoids the new element or contains it.</p>
+  <div class="graphs">
+    <figure><svg viewBox="0 0 220 145" width="220" role="img" aria-label="Pascal triangle"><text x="110" y="20">1</text><text x="90" y="48">1</text><text x="130" y="48">1</text><text x="70" y="76">1</text><text x="110" y="76">2</text><text x="150" y="76">1</text><text x="50" y="104">1</text><text x="90" y="104" class="hl">3</text><text x="130" y="104" class="hl">3</text><text x="170" y="104">1</text><text x="30" y="132">1</text><text x="70" y="132">4</text><text x="110" y="132" class="hl">6</text><text x="150" y="132">4</text><text x="190" y="132">1</text></svg><figcaption>Pascal’s triangle: each number is the sum of the two above, e.g. 3 + 3 = 6</figcaption></figure>
+  </div>
 </play-card>
 
 <play-card title="Binomial theorem and power set">
@@ -135,4 +141,5 @@
   <p><b>Proof by induction.</b> $|\mathcal P(\emptyset)|=1$.</p>
   <p>With a new element $a$, subsets either omit $a$ ($2^k$) or are one of those plus $a$ ($2^k$): total $2^{k+1}$.</p>
   <p><b>Second proof.</b> $\sum_k\binom nk=(1+1)^n$.</p>
+  <p class="see">See also: <a href="#math/sets/10">Power set</a>, <a href="#math/counting/3">Induction</a></p>
 </play-card>

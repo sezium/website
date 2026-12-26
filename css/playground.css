@@ -43,3 +43,7 @@ math-plot svg { display: block; width: 100%; background: var(--bg0); }
 .graphs figure { text-align: center; font-size: 13px; }
 .graphs svg { display: block; max-width: 100%; margin: 0 auto 4px; stroke: var(--txtctx); stroke-width: 2; fill: var(--hold); }
 .tree-search::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; }
+.graphs ellipse, .graphs path { fill: none; }
+.graphs text { stroke: none; fill: var(--txtctx); font-size: 16px; text-anchor: middle; }
+.graphs text.hl { fill: var(--hold); font-weight: bold; }
+#entry .see a { color: var(--link); }
