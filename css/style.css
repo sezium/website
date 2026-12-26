@@ -283,7 +283,7 @@ nav-bar .button { flex: none; }
 
 @media (max-width: 640px) {
   nav-bar .card-row { display: grid; grid-template-columns: 1fr auto auto; }
-  nav-bar .arrow-button { width: auto; padding: 0 24px 0 6px; }
+  nav-bar .arrow-button { width: auto; max-width: 256px; padding: 0 24px 0 6px; }
   .nav-links { display: contents; }
   .nav-links .button:nth-child(3) { grid-column: 2; }
 }
